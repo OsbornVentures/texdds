@@ -15,6 +15,10 @@ historical Git commits or retroactive build attestations.
   anchors, so missing section targets fail the static release checks.
 - Preserved catalog exports, prices, source claims and portal configuration.
   Updated the homepage schema date, sitemap date and public maintenance log.
+- Deployed source `9ce6e86` as `4d3c96ae-cc23-458a-9049-205cbc9ace12`
+  after signed-package verification and passing CI. The post-deployment audit
+  found no broken internal fragments; all catalog, checkout and login checks
+  passed. Recorded package hashes and results in `docs/deployments/`.
 
 ## 2026-12-03 — Checkout migration and readable daily emails
 

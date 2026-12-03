@@ -1,0 +1,41 @@
+{
+  "sourceCommit": "9ce6e862692c26c81c0f6b966622eee2e43b4a49",
+  "workflowRun": "https://github.com/OsbornVentures/texdds/actions/runs/47215933769",
+  "siteManifestSha256": "0ca5c1396c8304106bf315c7d14b2c1c0d5aa5b1241fff60e69237883cd23bde",
+  "projectName": "texdds",
+  "branch": "main",
+  "environment": "production",
+  "id": "4d3c96ae-cc23-458a-9049-205cbc9ace12",
+  "shortId": "4d3c96ae",
+  "url": "https://4d3c96ae.texdds.pages.dev",
+  "aliases": null,
+  "latestStage": {
+    "name": "deploy",
+    "started_on": null,
+    "ended_on": "2026-12-03T22:19:40.162004Z",
+    "status": "success"
+  },
+  "fileCount": 111,
+  "uploadedCount": 3,
+  "reusedCount": 108,
+  "isCanonicalProduction": true,
+  "assetManifestMatches": true,
+  "verifiedAt": "2026-12-03T22:19:44.047Z",
+  "passed": true,
+  "packageSHA256": {
+    "texdds-static-9ce6e862692c.zip": "8d8adb2eecfc0e5622088be3e2e4facaea986af6aff65ec5eb5d222408d9a54f",
+    "texdds-handoff-9ce6e862692c.zip": "c99e57ae9a51ebfc955e00b6356c3221dc928ad71bc65dcd6b05874fc0c1bde9"
+  },
+  "staticPackageAttestation": "Verified with gh attestation verify against OsbornVentures/texdds before deployment",
+  "publicLinkVerification": {
+    "status": "PASS",
+    "verifiedAt": "2026-12-03T22:20:24.927384+00:00",
+    "liveHtmlPages": 37,
+    "internalFragmentLinks": 1056,
+    "catalogLinks": 272,
+    "checkoutProductsAndPrices": "PASS",
+    "ppcCheckoutDestinations": "PASS",
+    "returningStudentLogin": "PASS",
+    "remainingBrokenFragments": 0
+  }
+}
