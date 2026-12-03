@@ -54,10 +54,10 @@ def main() -> int:
         "mysanantonio.com",
     }
     required_purchase_links = {
-        "https://stg.texdds.com/addpackage/1",
-        "https://stg.texdds.com/addreset/1",
-        "https://stg.texdds.com/addreset/2",
-        "https://stg.texdds.com/addreset/3",
+        "https://school.texdds.com/addpackage/1",
+        "https://school.texdds.com/addreset/1",
+        "https://school.texdds.com/addreset/2",
+        "https://school.texdds.com/addreset/3",
     }
     required_public_offer_targets = {
         "https://www.texdds.com/courses/#defensive-driving",
@@ -169,8 +169,8 @@ def main() -> int:
     for file in sorted(set(files_to_scan)):
         text = file.read_text(encoding="utf-8")
         rel = file.relative_to(ROOT).as_posix()
-        if "stg.texdds.com" in text and rel != "courses/index.html":
-            errors.append(f"{rel}: staging URL must only appear in courses/index.html")
+        if any(host in text for host in ("stg.texdds.com", "school.texdds.com")) and rel != "courses/index.html":
+            errors.append(f"{rel}: portal URL must only appear in courses/index.html")
         if re.search(r"https://texdds\.com(?:/|\b)", text):
             errors.append(f"{rel}: apex TexDDS URL must use https://www.texdds.com/")
         if "woff2" in text or "/assets/fonts/" in text or "@font-face" in text:
@@ -390,8 +390,8 @@ def main() -> int:
             strings = json_string_values(payload)
             if "purchase_url" in data_text:
                 errors.append(f"{rel}: purchase_url must not be exported")
-            if "stg.texdds.com" in data_text:
-                errors.append(f"{rel}: staging checkout URL must not be exported")
+            if any(host in data_text for host in ("stg.texdds.com", "school.texdds.com")):
+                errors.append(f"{rel}: portal checkout URL must not be exported")
             found_targets = {value for value in strings if value in required_public_offer_targets}
             if not required_public_offer_targets.issubset(found_targets):
                 errors.append(f"{rel}: missing public course anchor targets")
@@ -528,8 +528,8 @@ def main() -> int:
 
         if schema:
             for value in json_string_values(schema):
-                if "stg.texdds.com" in value:
-                    errors.append(f"{rel}: JSON-LD must not reference staging checkout URL")
+                if any(host in value for host in ("stg.texdds.com", "school.texdds.com")):
+                    errors.append(f"{rel}: JSON-LD must not reference portal checkout URL")
             for node in graph_nodes(schema):
                 types = node.get("@type", [])
                 if isinstance(types, str):
@@ -718,10 +718,10 @@ def main() -> int:
                 if '<meta property="og:url" content="https://www.texdds.com/texas/waco/">' not in text:
                     errors.append("texas/waco/index.html: og:url missing trailing slash")
 
-        for match in re.finditer(r'<a\b[^>]*href="[^"]*stg\.texdds\.com[^"]*"[^>]*>', text):
+        for match in re.finditer(r'<a\b[^>]*href="[^"]*(?:stg|school)\.texdds\.com[^"]*"[^>]*>', text):
             anchor = match.group(0)
             if 'rel="' not in anchor or "nofollow" not in anchor:
-                errors.append(f"{rel}: staging link should use rel=\"nofollow noopener\"")
+                errors.append(f"{rel}: portal link should use rel=\"nofollow noopener\"")
 
         for note_block in re.findall(
             r'<ul class="action-notes">(.*?)</ul>', text, flags=re.DOTALL
@@ -738,10 +738,10 @@ def main() -> int:
                 if value.startswith("/") and not value.startswith("//"):
                     if not internal_target(value).exists():
                         errors.append(f"{rel}: broken internal {attr} {value}")
-                if "stg.texdds.com" in value:
+                if any(host in value for host in ("stg.texdds.com", "school.texdds.com")):
                     stg_refs.append(f"{rel}: {value}")
                     if rel != "courses/index.html":
-                        errors.append(f"{rel}: staging link must stay gated behind /courses/")
+                        errors.append(f"{rel}: portal link must stay gated behind /courses/")
                     if value in required_purchase_links:
                         found_purchase_links.add(value)
 

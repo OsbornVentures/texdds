@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "script": "texdds-ppc",
+  "host": "go.texdds.com",
+  "importedAt": "2026-12-03",
+  "observedDeployment": "08d185ab-ded2-4650-b200-5f23fb36223a",
+  "observedVersion": "035438f3-6aff-42d1-b863-d75be485b9d9",
+  "originalWorkerSHA256": "11771c342c30b88da33be64c52fd5f58e452abaf497b312e3a9890b2e061e815",
+  "note": "Imported from the live Worker for a scoped checkout/report repair; no provenance is claimed for its pre-Git deployment."
+}

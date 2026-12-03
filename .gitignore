@@ -11,6 +11,12 @@
 !/docs/
 !/scripts/
 !/texddssitefull/
+!/telemetry/
+/telemetry/*
+!/telemetry/worker.mjs
+!/telemetry/deployment.json
+!/telemetry/import.json
+!/telemetry/README.md
 !/site-tools/
 /site-tools/*
 !/site-tools/validate_site.py

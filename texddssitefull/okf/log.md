@@ -9,6 +9,13 @@ timestamp: "2026-08-14T00:00:00-05:00"
 
 # TexDDS OKF Change Log
 
+## [2026-12-03] Checkout routing
+
+- Updated the four purchase buttons on the customer Courses page to the migrated school portal.
+- Verified the selected products and unchanged prices on the provider checkout.
+- Preserved public course fragments, offer exports, JSON-LD offer URLs and source ledger.
+- Synchronized the Courses page review date, schema modification date and sitemap date.
+
 ## [2026-10-22] October batch updates
 
 - Preserved the source-backed court graph, locality data feeds and discovery files.

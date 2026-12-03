@@ -3,7 +3,7 @@
   "deployRoot": "texddssitefull",
   "canonicalOrigin": "https://www.texdds.com",
   "fileCount": 113,
-  "byteCount": 7347943,
+  "byteCount": 7348344,
   "files": [
     {
       "path": ".well-known/agent-discovery.json",
@@ -157,8 +157,8 @@
     },
     {
       "path": "courses/index.html",
-      "bytes": 81701,
-      "sha256": "31b1c79cb8cb456798a38ada375240078f48c9033034a0531d1b1308204f57c5"
+      "bytes": 81713,
+      "sha256": "070b8686fba7667cedb72f2bd5590aabd9fd5c79744490b471cc61d9f13325ba"
     },
     {
       "path": "favicon.ico",
@@ -357,8 +357,8 @@
     },
     {
       "path": "okf/log.md",
-      "bytes": 4663,
-      "sha256": "f0511a9108dfca522d226dba35faa421f620a7550fbe3932fa49015c15722f98"
+      "bytes": 5052,
+      "sha256": "a6ce213982e234604b9603e6b1a153602800eb93d320c1c9a4414e125124b911"
     },
     {
       "path": "okf/manifest.json",
@@ -423,7 +423,7 @@
     {
       "path": "sitemap.xml",
       "bytes": 3134,
-      "sha256": "8ef8dcc7ebcabc9d6229859d14626d57619b4f37e3d3e42f8bce72af66a5752a"
+      "sha256": "c50c87fe87317a32d3490fd905af64262e0a5a99b63bc9aed6d6bde508441dbd"
     },
     {
       "path": "terms/index.html",

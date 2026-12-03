@@ -1,0 +1,17 @@
+{
+  "script": "texdds-ppc",
+  "host": "go.texdds.com",
+  "main_module": "worker.mjs",
+  "compatibility_date": "2026-10-02",
+  "keep_assets": true,
+  "keep_bindings": [
+    "plain_text",
+    "secret_text",
+    "d1",
+    "send_email",
+    "assets"
+  ],
+  "preserveRoutes": true,
+  "preserveSchedules": true,
+  "databaseMigrations": []
+}

@@ -36,10 +36,14 @@ the repository root as a document root: it includes maintenance documentation.
 
 ## External services
 
-- `stg.texdds.com`: existing login, checkout and course-delivery application.
-  The course page intentionally links to it. Its homepage redirect applies
-  only to `/` on GET/HEAD; login and checkout paths must remain intact. A
-  zone-level `X-Robots-Tag: noindex, follow` excludes its responses from search.
+- `school.texdds.com`: migrated checkout and course application. The four
+  purchase buttons link directly to its verified product endpoints.
+- `stg.texdds.com`: legacy portal links currently redirect to the school host.
+  Returning-student links are preserved. This repository does not deploy or
+  change either portal, their DNS, or their redirect/header rules.
+- `go.texdds.com`: separate campaign/reporting Worker; see
+  [telemetry maintenance](../telemetry/README.md). Its deployment retains the
+  existing landing assets and does not install routes on either portal.
 - Google Tag Manager and public profile links remain external dependencies.
   IDs embedded in public HTML are public configuration, not account credentials.
 - Preview Pages hosts must remain noindex, and production canonical pages must

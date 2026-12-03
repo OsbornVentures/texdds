@@ -26,9 +26,10 @@ python -m unittest discover -s scripts -p 'test_*.py'
 
 Open `http://localhost:8080`. Python's preview server does not apply Cloudflare
 redirects, headers or custom 404 routing. See [hosting notes](docs/HOSTING.md).
-The checkout, payment flow, student accounts and course delivery remain on the
-separate `stg.texdds.com` application; they are not a static-site backend in this
-repository. Public analytics integrations also remain external services.
+The checkout, payment flow, student accounts and course delivery are on the
+separate `school.texdds.com` application. Legacy `stg.texdds.com` links redirect
+there. These services are not a static-site backend in this repository.
+The separate go-page/reporting Worker is maintained under [telemetry](telemetry/README.md).
 
 ## Release and handoff
 

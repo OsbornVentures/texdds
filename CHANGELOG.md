@@ -4,6 +4,25 @@ Dates use America/Chicago. Entries before November 23, 2026 are imported from
 local release records and the site's existing public OKF log. They are not
 historical Git commits or retroactive build attestations.
 
+## 2026-12-03 — Checkout migration and readable daily emails
+
+- Pointed the four Courses purchase buttons and the go-page course/bundle
+  redirects directly to the verified school.texdds.com product endpoints.
+  Public course fragments, prices and returning-student login links are unchanged.
+- Imported the running reporting Worker into a narrowly allowlisted telemetry
+  directory. The ignored local PPC rewrite remains outside this release.
+- Read payment-page traffic from both old and new checkout hosts, deduplicating
+  daily internet addresses across hosts and excluding redirects and known bots.
+- Versioned corrected estimates; preserve the prior cached aggregate when
+  recovery succeeds and mark unrecoverable historical data as incomplete.
+  Already delivered emails and reported school totals are not rewritten.
+- Reworded the existing daily email in plain English, distinguishing checkout
+  activity from paid sales and disconnected advertising data from zero spend.
+- Added focused telemetry regression checks and a repository-gated Worker
+  uploader that retains existing assets, bindings, routes and schedules.
+- No staging/LMS configuration, database schema, campaign settings or ad budgets
+  are changed. Production application and verification are recorded separately.
+
 ## 2026-11-23 — Public static handoff (v1.0.0)
 
 - Imported the current production static website: 113 files, including 111
