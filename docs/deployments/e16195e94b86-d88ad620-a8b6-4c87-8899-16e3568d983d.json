@@ -1,0 +1,43 @@
+{
+  "sourceCommit": "e16195e94b86ef09edfe01fc6ef03db0b5000cdc",
+  "workflowRun": "https://github.com/OsbornVentures/texdds/actions/runs/47211452443",
+  "siteManifestSha256": "16e62172096c72869ca156fd1849e571f8baa8258b01aac83afe0c0a98320b4d",
+  "projectName": "texdds",
+  "branch": "main",
+  "environment": "production",
+  "id": "d88ad620-a8b6-4c87-8899-16e3568d983d",
+  "shortId": "d88ad620",
+  "url": "https://d88ad620.texdds.pages.dev",
+  "aliases": null,
+  "latestStage": {
+    "name": "deploy",
+    "started_on": null,
+    "ended_on": "2026-12-03T21:54:11.63174Z",
+    "status": "success"
+  },
+  "fileCount": 111,
+  "uploadedCount": 3,
+  "reusedCount": 108,
+  "isCanonicalProduction": true,
+  "assetManifestMatches": true,
+  "verifiedAt": "2026-12-03T21:54:15.426Z",
+  "passed": true,
+  "packageSHA256": {
+    "texdds-static-e16195e94b86.zip": "f250e8649948077b4ff402d780674dae936aa882f266b011a50280aded329f82",
+    "texdds-handoff-e16195e94b86.zip": "085ebd20b4bd2e631baa2b94625e19856fe420e9e2ce9d1c19724615e31172b7"
+  },
+  "staticPackageAttestation": "Verified with gh attestation verify against OsbornVentures/texdds before deployment",
+  "publicHttpVerification": {
+    "status": "PASS",
+    "verifiedAt": "2026-12-03T21:54:36.715Z",
+    "checks": [
+      "four direct school checkout links",
+      "four public course fragments preserved",
+      "returning-student login preserved",
+      "schema and visible date aligned",
+      "sitemap date aligned",
+      "homepage course fragment preserved",
+      "canonical apex redirect"
+    ]
+  }
+}
