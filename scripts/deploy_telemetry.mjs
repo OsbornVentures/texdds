@@ -19,6 +19,9 @@ const packages=JSON.parse(command(process.env.PYTHON||'python','scripts/static_r
 const packageHashes={};
 for(const file of packages.files.filter(name=>name.endsWith('.zip')))packageHashes[file]=sha256(await readFile(path.join('dist',file)));
 const config=JSON.parse(await readFile('telemetry/deployment.json','utf8'));
+const committedConfig=spawnSync('git',['show','HEAD:telemetry/deployment.json'],{cwd:root,windowsHide:true});
+assert.equal(committedConfig.status,0);
+assert.deepEqual(config,JSON.parse(committedConfig.stdout.toString('utf8')));
 assert.equal(config.script,'texdds-ppc');assert.equal(config.host,'go.texdds.com');
 assert.equal(config.keep_assets,true);assert.deepEqual(config.databaseMigrations,[]);
 const bytes=await readFile('telemetry/worker.mjs');
@@ -98,7 +101,7 @@ const receipt={schemaVersion:1,service:'texdds-ppc',host:'go.texdds.com',sourceC
   workflowRun:gate.workflowRun,deploymentId:deployment.id,versions:deployment.versions,
   deployedAt:deployment.created_on,workerSHA256:sourceHash,previousWorkerSHA256:beforeHash,
   packageSHA256:packageHashes,
-  deploymentConfigSHA256:sha256(await readFile('telemetry/deployment.json')),
+  deploymentConfigSHA256:sha256(committedConfig.stdout),
   metadataSHA256:sha256(JSON.stringify(metadata)),retainedAssetSHA256:assetsBefore,verification:'PENDING'};
 await mkdir('docs/deployments',{recursive:true});
 const receiptPath=path.join('docs/deployments',gate.commit+'-telemetry-'+deployment.id+'.json');
@@ -111,7 +114,12 @@ try{
   assert.deepEqual(after.schedules,before.schedules,'Schedules changed');
   assert.deepEqual(await publicAssets(),assetsBefore,'Existing PPC assets changed');
   for(const [offer,route] of [['course','addreset/1'],['bundle','addpackage/1']]){
-    const response=await fetch('https://go.texdds.com/out/'+offer,{headers:validationHeaders,redirect:'manual'});
+    let response;
+    for(let attempt=0;attempt<10;attempt++){
+      response=await fetch('https://go.texdds.com/out/'+offer,{headers:validationHeaders,redirect:'manual'});
+      if(response.status===302&&response.headers.get('Location')==='https://school.texdds.com/'+route)break;
+      await new Promise(resolve=>setTimeout(resolve,2000));
+    }
     assert.equal(response.status,302);assert.equal(response.headers.get('Location'),'https://school.texdds.com/'+route);
   }
   receipt.verification='PASS';receipt.verifiedAt=new Date().toISOString();

@@ -4,7 +4,7 @@ Dates use America/Chicago. Entries before November 23, 2026 are imported from
 local release records and the site's existing public OKF log. They are not
 historical Git commits or retroactive build attestations.
 
-## 2026-12-03 — Checkout migration and readable daily emails
+## 2026-12-03 â€” Checkout migration and readable daily emails
 
 - Pointed the four Courses purchase buttons and the go-page course/bundle
   redirects directly to the verified school.texdds.com product endpoints.
@@ -22,8 +22,16 @@ historical Git commits or retroactive build attestations.
   uploader that retains existing assets, bindings, routes and schedules.
 - No staging/LMS configuration, database schema, campaign settings or ad budgets
   are changed. Production application and verification are recorded separately.
+- Applied and verified the reporting Worker from `d4398e2`; deployment
+  `72c4af10-7560-4bd6-b867-18ce42b0e6dd`. Existing bindings, routes, schedule and
+  landing assets were retained. The four Courses buttons await static deployment.
+- Restored recoverable cached checkout estimates, preserving the original
+  aggregates, sent-email history and school totals. No test or replacement
+  email was sent. Operational traffic data remains private.
+- Made upload verification tolerate observed edge propagation and hash the
+  committed configuration bytes consistently across Windows and Linux.
 
-## 2026-11-23 — Public static handoff (v1.0.0)
+## 2026-11-23 â€” Public static handoff (v1.0.0)
 
 - Imported the current production static website: 113 files, including 111
   assets and two Cloudflare configuration files; 36 HTML pages and all media,
@@ -43,7 +51,7 @@ historical Git commits or retroactive build attestations.
   handoff instructions, including the separate student portal dependency.
 - No production deployment or customer-facing content change in this release.
 
-## 2026-10-30 — Course comparison link visibility (imported)
+## 2026-10-30 â€” Course comparison link visibility (imported)
 
 - Made linked course names inherit the comparison table header color so the
   text remains visible. Preserved comparison content, schema and purchase links.
@@ -52,7 +60,7 @@ historical Git commits or retroactive build attestations.
   `0e480199-802e-494e-bb44-7eeb2ab2c4d6`.
 - Evidence: [verification](docs/history/imported/2026-10-30-verification.json).
 
-## 2026-10-22 — October website updates (imported)
+## 2026-10-22 â€” October website updates (imported)
 
 - Added the About page, updated the homepage and course comparison/FAQs, and
   expanded city-page titles, introductory content and related links.
@@ -68,7 +76,7 @@ historical Git commits or retroactive build attestations.
   [QA](docs/history/imported/2026-10-22-qa-results.json),
   [existing public log](texddssitefull/okf/log.md).
 
-## 2026-10-02 — September copy and schema updates (imported)
+## 2026-10-02 â€” September copy and schema updates (imported)
 
 - Updated page titles, brand copy, FAQs, review labeling and source records.
 - Verified and labeled the San Angelo Google rating snapshot; preserved
@@ -79,7 +87,7 @@ historical Git commits or retroactive build attestations.
   [QA](docs/history/imported/2026-10-02-qa-results.json),
   [existing public log](texddssitefull/okf/log.md).
 
-## 2026-08-14 — Static website and knowledge bundle (imported)
+## 2026-08-14 â€” Static website and knowledge bundle (imported)
 
 - Generated customer pages, Terms, locality guidance and the OKF v0.2 public
   knowledge bundle with source ledger, offers, FAQs and discovery exports.

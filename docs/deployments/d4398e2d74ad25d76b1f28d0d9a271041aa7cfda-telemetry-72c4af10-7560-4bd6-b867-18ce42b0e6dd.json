@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "service": "texdds-ppc",
+  "host": "go.texdds.com",
+  "sourceCommit": "d4398e2d74ad25d76b1f28d0d9a271041aa7cfda",
+  "workflowRun": "https://github.com/OsbornVentures/texdds/actions/runs/47210940401",
+  "deploymentId": "72c4af10-7560-4bd6-b867-18ce42b0e6dd",
+  "versions": [
+    {
+      "version_id": "f4370c7e-f040-491a-993c-98b3f46e0cb6",
+      "percentage": 100
+    }
+  ],
+  "deployedAt": "2026-12-03T21:51:22.578647Z",
+  "workerSHA256": "9962c3f01b3a1a8d68257240e03f2fe5958c4d2e10204a64058e7b35fccd7e7d",
+  "previousWorkerSHA256": "11771c342c30b88da33be64c52fd5f58e452abaf497b312e3a9890b2e061e815",
+  "packageSHA256": {
+    "texdds-static-d4398e2d74ad.zip": "f250e8649948077b4ff402d780674dae936aa882f266b011a50280aded329f82",
+    "texdds-handoff-d4398e2d74ad.zip": "b667d19c28087a684a349508a8670bf45ca53eaa9b46c4173ffe7be838db780a"
+  },
+  "deploymentConfigSHA256": "2684227350dda09b98e7ed9e7139511188285c0a02674ab437c674dcb4d01b80",
+  "metadataSHA256": "984d02b158a32af3e10df3aff856579b04645d1f1a2fe4fca696d0272751b7f8",
+  "retainedAssetSHA256": {
+    "/styles.css": "410aa49bc01a737af63b84cb3b1d82fea887651fff79b790c9af39462631bcba",
+    "/app.mjs": "03eaa63648eb6b7a6cb49d5ac2d68de230aa0e5aa6b428164c257e3c54905b10",
+    "/season.mjs": "45110df511806bd88eb08c3d11254a5f588e23d05f985cdef5f9443ea0f31e4c",
+    "/robots.txt": "7c3302fc52f01e021b9571850409107a7f9f2d8bd2b6f0b6ea7588a434c3da6e",
+    "/assets/TXDDS_logo-316.webp": "1323d476777bed46b0bd456aabaca937e9e7cde3189bb194449d0ecee953cc20",
+    "/assets/seal_large-240.webp": "469e6b577e904d54a2cd7343dfde2fc4e5ab6543d4fe76d0fa454d91d56a0924",
+    "/assets/gary-randy-belair.webp": "65619a85e0de2f17a2514d1894487a918146fe74dc621b69cd2daaeddc1cd89e",
+    "/assets/favicon.ico": "c3c6030fefb229e5956cb4d66c197bb942eec269a2b38c37dab2464536b11925"
+  },
+  "verification": "PASS",
+  "verificationAttempts": [
+    {
+      "result": "PROPAGATING",
+      "observation": "Initial edge request still returned the previous checkout destination after the API module and configuration checks passed."
+    },
+    {
+      "result": "PASS",
+      "verifiedAt": "2026-12-03T21:52:39.087Z"
+    }
+  ],
+  "verifiedAt": "2026-12-03T21:52:39.088Z",
+  "checks": [
+    "committed module bytes",
+    "existing asset hashes",
+    "unchanged bindings at initial upload verification",
+    "unchanged routes and domains",
+    "unchanged schedules",
+    "course and bundle redirects after propagation"
+  ],
+  "reportVerification": {
+    "privateEndpoint": "PASS",
+    "correctedMeasurementVersion": "dual-host-daily-ip-v2",
+    "recoveredCompletedDays": {
+      "from": "2026-11-03",
+      "through": "2026-12-02"
+    },
+    "outsideAvailableHistory": {
+      "from": "2026-10-30",
+      "through": "2026-11-02"
+    },
+    "sentEmailHistoryPreserved": true,
+    "reportedSchoolSalesPreserved": true,
+    "testOrResentEmails": 0
+  }
+}
