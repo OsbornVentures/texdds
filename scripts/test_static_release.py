@@ -58,6 +58,17 @@ class ReleaseBoundaries(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'CHANGELOG.md'):
                 release.check_changelog('base')
 
+    def test_fragments_require_visible_ids_or_named_anchors(self):
+        with tempfile.TemporaryDirectory(dir=self.temp_root) as folder:
+            target = Path(folder) / 'index.html'
+            target.write_text('<section id="course-one"></section><a name="legacy name"></a>', encoding='utf-8')
+            cache = {}
+            for fragment in ['course-one', 'legacy%20name', 'course-one:~:text=Course', ':~:text=Course', '']:
+                release.validate_fragment(target, fragment, cache)
+            with self.assertRaisesRegex(ValueError, 'Missing HTML fragment'):
+                release.validate_fragment(target, 'retired-course', cache)
+            self.assertEqual(len(cache), 1)
+
 
 if __name__ == '__main__':
     unittest.main()

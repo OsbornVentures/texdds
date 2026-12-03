@@ -4,6 +4,18 @@ Dates use America/Chicago. Entries before November 23, 2026 are imported from
 local release records and the site's existing public OKF log. They are not
 historical Git commits or retroactive build attestations.
 
+## 2026-12-03 — Catalog and fragment audit
+
+- Verified 272 live catalog links across 35 pages, all four selected checkout
+  products/prices, both PPC checkout routes and the returning-student login.
+- Audited 1,056 internal fragment links across 37 live HTML pages. Course
+  fragments were correct; repaired the one stale homepage license-verification
+  fragment to the existing Resources provider-license section.
+- Added HTML fragment validation, including same-page and percent-encoded
+  anchors, so missing section targets fail the static release checks.
+- Preserved catalog exports, prices, source claims and portal configuration.
+  Updated the homepage schema date, sitemap date and public maintenance log.
+
 ## 2026-12-03 — Checkout migration and readable daily emails
 
 - Pointed the four Courses purchase buttons and the go-page course/bundle

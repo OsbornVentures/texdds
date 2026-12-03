@@ -9,6 +9,12 @@ timestamp: "2026-08-14T00:00:00-05:00"
 
 # TexDDS OKF Change Log
 
+## [2026-12-03] Fragment audit
+
+- Verified catalog links and course fragments across the public site.
+- Corrected the homepage license-verification link to the existing provider-license section in Resources.
+- Preserved the source ledger, offer exports and public course anchors; synchronized the homepage schema and sitemap modification dates.
+
 ## [2026-12-03] Checkout routing
 
 - Updated the four purchase buttons on the customer Courses page to the migrated school portal.

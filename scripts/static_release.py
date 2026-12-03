@@ -92,14 +92,32 @@ class Links(HTMLParser):
     def __init__(self):
         super().__init__()
         self.refs = []
+        self.ids = set()
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if attrs.get('id'):
+            self.ids.add(attrs['id'])
+        if tag == 'a' and attrs.get('name'):
+            self.ids.add(attrs['name'])
         for key in ('href', 'src'):
             if attrs.get(key):
                 self.refs.append(attrs[key])
         if attrs.get('srcset'):
             self.refs.extend(item.strip().split()[0] for item in attrs['srcset'].split(',') if item.strip())
+
+
+def validate_fragment(target: Path, fragment: str, cache: dict) -> None:
+    # Text-fragment directives are browser searches, not element IDs.
+    anchor = unquote(fragment.split(':~:', 1)[0])
+    if not anchor or target.suffix.lower() != '.html':
+        return
+    if target not in cache:
+        parser = Links()
+        parser.feed(target.read_text(encoding='utf-8'))
+        cache[target] = parser
+    if anchor not in cache[target].ids:
+        raise ValueError(f'Missing HTML fragment: {target.name}#{anchor}')
 
 
 def validate() -> dict:
@@ -109,14 +127,18 @@ def validate() -> dict:
     expected_sums = ''.join(f"{f['sha256']}  texddssitefull/{f['path']}\n" for f in actual['files'])
     if (ROOT / 'docs/SITE-SHA256SUMS.txt').read_text(encoding='utf-8') != expected_sums:
         raise ValueError('SITE-SHA256SUMS.txt is stale')
+    fragment_cache = {}
     for p in SITE.rglob('*.html'):
         parser = Links()
         parser.feed(p.read_text(encoding='utf-8'))
+        fragment_cache[p.resolve()] = parser
         for ref in parser.refs:
             url = urlsplit(ref)
             if url.scheme not in ('', 'http', 'https') or (url.netloc and url.netloc != 'www.texdds.com'):
                 continue
             if not url.path:
+                target = (SITE / 'index.html') if url.netloc else p
+                validate_fragment(target.resolve(), url.fragment, fragment_cache)
                 continue
             path = unquote(url.path)
             target = (SITE / path.lstrip('/')) if path.startswith('/') else (p.parent / path)
@@ -132,6 +154,7 @@ def validate() -> dict:
                     target = clean_target.with_suffix('.html')
             if not target.is_file():
                 raise ValueError(f'Missing local asset: {p.relative_to(SITE)} -> {ref}')
+            validate_fragment(target.resolve(), url.fragment, fragment_cache)
     # Preserve the established content/schema/purchase-link contract validator.
     contract = json.loads(run(sys.executable, 'site-tools/validate_site.py'))
     for name in git('ls-files', '-z').split('\0'):
