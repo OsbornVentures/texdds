@@ -23,7 +23,12 @@ historical Git commits or retroactive build attestations.
   pipeline, including an insurance landing-to-payment reporting regression.
   The report retains its existing Other website pages category for this route.
 - Updated affected page dates, sitemap, public maintenance log and static-file
-  hashes. This entry records source changes; no production deployment is claimed.
+  hashes.
+- Deployed exact source `124895e` as `83b8d5d3-397a-4a5b-b557-354cb3dbaefd`
+  after signed-package verification and passing CI. All 114 uploaded/reused
+  asset manifest entries matched; all 35 changed public URLs, canonical and
+  preview indexing headers, redirects, live schema/OKF and page layout passed
+  verification. Recorded package hashes and results in `docs/deployments/`.
 
 ## 2026-12-03 — Catalog and fragment audit
 

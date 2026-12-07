@@ -1,0 +1,444 @@
+{
+  "sourceCommit": "124895ed41557ffb754a79f5c757a01c0e3ef908",
+  "workflowRun": "https://github.com/OsbornVentures/texdds/actions/runs/47882528762",
+  "siteManifestSha256": "05259ef1071aa262add91c2a57bff9723036d243ba2629578aba8a60ff218d17",
+  "projectName": "texdds",
+  "branch": "main",
+  "environment": "production",
+  "id": "83b8d5d3-397a-4a5b-b557-354cb3dbaefd",
+  "shortId": "83b8d5d3",
+  "url": "https://83b8d5d3.texdds.pages.dev",
+  "aliases": null,
+  "latestStage": {
+    "name": "deploy",
+    "started_on": null,
+    "ended_on": "2026-12-07T17:51:46.354725Z",
+    "status": "success"
+  },
+  "fileCount": 114,
+  "uploadedCount": 35,
+  "reusedCount": 79,
+  "isCanonicalProduction": true,
+  "assetManifestMatches": true,
+  "verifiedAt": "2026-12-07T17:51:48.039Z",
+  "passed": true,
+  "packageSHA256": {
+    "texdds-static-124895ed4155.zip": "d9b3c4447599e149e7e7058bc20739ceb593e961242bc3f39e89da0bbabe420c",
+    "texdds-handoff-124895ed4155.zip": "343ddc960a576c1ca609fb382447269a1193cd718ea9376b3ab458bdf544e459"
+  },
+  "packageAttestations": {
+    "status": "PASS",
+    "method": "gh attestation verify --repo OsbornVentures/texdds",
+    "artifacts": [
+      "texdds-static-124895ed4155.zip",
+      "texdds-handoff-124895ed4155.zip"
+    ],
+    "verifiedBeforeDeployment": true
+  },
+  "liveBrowserVerification": {
+    "status": "PASS",
+    "verifiedAt": "2026-12-07T17:53:03.213199+00:00",
+    "url": "https://www.texdds.com/insurance-discount/",
+    "desktopRendering": "PASS",
+    "mobileViewportWidth": 390,
+    "mobileDocumentWidth": 375,
+    "h1Count": 1,
+    "insuranceEnrollmentLinks": 3,
+    "enrollmentDestination": "https://school.texdds.com/addreset/3",
+    "tableHeaderContrast": "PASS",
+    "consoleErrors": 0,
+    "checkoutSubmitted": false
+  },
+  "publicHttpVerification": {
+    "sourceCommit": "124895ed41557ffb754a79f5c757a01c0e3ef908",
+    "deploymentId": "83b8d5d3-397a-4a5b-b557-354cb3dbaefd",
+    "verifiedAt": "2026-12-07T17:53:04.997Z",
+    "changedPublicAssets": 35,
+    "assetChecks": [
+      {
+        "path": "/.well-known/agent-discovery.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "expectedSha256": "a6a76c0a8f48e1207ed79a68a84c0ea97399b83df4aa4928aff54e5021682721",
+        "servedSha256": "a6a76c0a8f48e1207ed79a68a84c0ea97399b83df4aa4928aff54e5021682721",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/.well-known/agent-skills/index.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "expectedSha256": "9fd75763c933fe2266911b9547733022a88ca4d00fe61bb6c1d6297697cdc493",
+        "servedSha256": "9fd75763c933fe2266911b9547733022a88ca4d00fe61bb6c1d6297697cdc493",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/.well-known/agent-skills/texdds-site-discovery/SKILL.md",
+        "status": 200,
+        "contentType": "text/markdown; charset=utf-8",
+        "expectedSha256": "2e70c73a754499c1c13f0a1063001104443566cd605bb400c1ae44fd9a3d122f",
+        "servedSha256": "2e70c73a754499c1c13f0a1063001104443566cd605bb400c1ae44fd9a3d122f",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/.well-known/ai-discovery.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "expectedSha256": "a6a76c0a8f48e1207ed79a68a84c0ea97399b83df4aa4928aff54e5021682721",
+        "servedSha256": "a6a76c0a8f48e1207ed79a68a84c0ea97399b83df4aa4928aff54e5021682721",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/.well-known/api-catalog",
+        "status": 200,
+        "contentType": "application/linkset+json; profile=\"https://www.rfc-editor.org/info/rfc9727\"; charset=utf-8",
+        "expectedSha256": "588aa10ba77accf1e847d93b0bd33c2438b4d6838258b829b9652d1bb42c2305",
+        "servedSha256": "588aa10ba77accf1e847d93b0bd33c2438b4d6838258b829b9652d1bb42c2305",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/.well-known/llms.txt",
+        "status": 200,
+        "contentType": "text/plain; charset=utf-8",
+        "expectedSha256": "26c1b2a008a004746ee581952d368efdc2bcec338787f8be924aea45d0a51049",
+        "servedSha256": "26c1b2a008a004746ee581952d368efdc2bcec338787f8be924aea45d0a51049",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/.well-known/okf-index.md",
+        "status": 200,
+        "contentType": "text/markdown; charset=utf-8",
+        "expectedSha256": "c414d936c947cbd36e8ebf17d458cfcdbc1e0700d0446efe00239113bab3fbf3",
+        "servedSha256": "c414d936c947cbd36e8ebf17d458cfcdbc1e0700d0446efe00239113bab3fbf3",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/.well-known/okf-manifest.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "expectedSha256": "7d4db258f6d86f8122db9f7e5ca737f5ca0d8082bd09782a7398ecdbe04befdb",
+        "servedSha256": "7d4db258f6d86f8122db9f7e5ca737f5ca0d8082bd09782a7398ecdbe04befdb",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/.well-known/okf-md.yaml",
+        "status": 200,
+        "contentType": "application/yaml; charset=utf-8",
+        "expectedSha256": "7d9916fdd7992bb4e34424a047f8bb046aaf1aee4919773140f5a9df81ac7a2f",
+        "servedSha256": "7d9916fdd7992bb4e34424a047f8bb046aaf1aee4919773140f5a9df81ac7a2f",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/.well-known/okf-sources.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "expectedSha256": "8a752bf6e35bcf8b875c6d83e45875dc6b5ccea31b0b844f77af7553f2f10da0",
+        "servedSha256": "8a752bf6e35bcf8b875c6d83e45875dc6b5ccea31b0b844f77af7553f2f10da0",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/.well-known/site-status.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "expectedSha256": "3dd0d9e56d33d2bb60b0c264495c679a70856e920edd463480faf3bc8592737c",
+        "servedSha256": "3dd0d9e56d33d2bb60b0c264495c679a70856e920edd463480faf3bc8592737c",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/courses/",
+        "status": 200,
+        "contentType": "text/html; charset=utf-8",
+        "expectedSha256": "bd9148ae2fb946bd57a4ec001cdbd1b159fd6e061ed5c41ea77e34e3b7499a89",
+        "servedSha256": "113ef8e27f6fe34581733826f2d0a981ebbceb333cd99c9b092a70276638d20e",
+        "exactBytes": false,
+        "headMatches": true,
+        "mainMatches": true,
+        "schemaMatches": true,
+        "hostingEmailObfuscationObserved": true,
+        "passed": true
+      },
+      {
+        "path": "/",
+        "status": 200,
+        "contentType": "text/html; charset=utf-8",
+        "expectedSha256": "13153f8bf6b6a95a8589e690fc7c1e02f0c55a95c2ed4d21cbc60af8db86285c",
+        "servedSha256": "efe9765abf8f756278cd497232f319b4d858a010d65b5eb6f55a24ecfbd25ba0",
+        "exactBytes": false,
+        "headMatches": true,
+        "mainMatches": true,
+        "schemaMatches": true,
+        "hostingEmailObfuscationObserved": true,
+        "passed": true
+      },
+      {
+        "path": "/insurance-discount/",
+        "status": 200,
+        "contentType": "text/html; charset=utf-8",
+        "expectedSha256": "2e69b159d9cb196065ac48a4519308539b6ee87c293b74b56e1193a88305b974",
+        "servedSha256": "be828ef49c3832ca635e8bf5da084432d3293f0ffb38361feac58184c488e072",
+        "exactBytes": false,
+        "headMatches": true,
+        "mainMatches": true,
+        "schemaMatches": true,
+        "hostingEmailObfuscationObserved": true,
+        "passed": true
+      },
+      {
+        "path": "/llms.txt",
+        "status": 200,
+        "contentType": "text/plain; charset=utf-8",
+        "expectedSha256": "26c1b2a008a004746ee581952d368efdc2bcec338787f8be924aea45d0a51049",
+        "servedSha256": "26c1b2a008a004746ee581952d368efdc2bcec338787f8be924aea45d0a51049",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/AGENTS.md",
+        "status": 200,
+        "contentType": "text/markdown; charset=utf-8",
+        "expectedSha256": "5f11e6ce77027dbdd1184b5c768b4702c0d5c6f7c37c42234256c1bee61fa97b",
+        "servedSha256": "5f11e6ce77027dbdd1184b5c768b4702c0d5c6f7c37c42234256c1bee61fa97b",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/entities/texdds.md",
+        "status": 200,
+        "contentType": "text/markdown; charset=utf-8",
+        "expectedSha256": "7ba3b70ca256420d43d7c47b5483a76e2580a035942502acf548d268c98f4a12",
+        "servedSha256": "7ba3b70ca256420d43d7c47b5483a76e2580a035942502acf548d268c98f4a12",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/entity.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "expectedSha256": "5e36bd86cca7e728dc67802c4583ddf2cdf02248a65631f69c249c09876b18db",
+        "servedSha256": "5e36bd86cca7e728dc67802c4583ddf2cdf02248a65631f69c249c09876b18db",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/faqs/faqs.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "expectedSha256": "eb2a8d69e6cfc148c23781c737b07b42e94cc333976ed66c9cfb3731e35eccc5",
+        "servedSha256": "eb2a8d69e6cfc148c23781c737b07b42e94cc333976ed66c9cfb3731e35eccc5",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/faqs/index.md",
+        "status": 200,
+        "contentType": "text/markdown; charset=utf-8",
+        "expectedSha256": "87316f92982110ca4fe9be6965b38eb38e855a021815ef201f7437bd79172e1e",
+        "servedSha256": "87316f92982110ca4fe9be6965b38eb38e855a021815ef201f7437bd79172e1e",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/",
+        "status": 200,
+        "contentType": "text/html; charset=utf-8",
+        "expectedSha256": "1dbd172b3dfb0ea457fabcbdde1b1f5b47e401751739f0e651b6cf7fe43008b7",
+        "servedSha256": "1dbd172b3dfb0ea457fabcbdde1b1f5b47e401751739f0e651b6cf7fe43008b7",
+        "exactBytes": true,
+        "headMatches": true,
+        "mainMatches": true,
+        "schemaMatches": true,
+        "hostingEmailObfuscationObserved": false,
+        "passed": true
+      },
+      {
+        "path": "/okf/index.md",
+        "status": 200,
+        "contentType": "text/markdown; charset=utf-8",
+        "expectedSha256": "ad341ff46e43da49a99034106b18847d9d82a45365b01e6fc1491ee1805f3608",
+        "servedSha256": "ad341ff46e43da49a99034106b18847d9d82a45365b01e6fc1491ee1805f3608",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/insurance-discount/faqs.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "expectedSha256": "e551383b5e50e597ae8b9efd8307bbd202af1567643a5f9fb3e6dd36374e0b64",
+        "servedSha256": "e551383b5e50e597ae8b9efd8307bbd202af1567643a5f9fb3e6dd36374e0b64",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/insurance-discount/index.md",
+        "status": 200,
+        "contentType": "text/markdown; charset=utf-8",
+        "expectedSha256": "bc44079ee23f1e9f6ff9dab6848c8c095c573637cb359833305a1bef1eff1019",
+        "servedSha256": "bc44079ee23f1e9f6ff9dab6848c8c095c573637cb359833305a1bef1eff1019",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/log.md",
+        "status": 200,
+        "contentType": "text/markdown; charset=utf-8",
+        "expectedSha256": "b0e7489fc8919cb98cd6e20ea7c53c88a941ebedda3804e18f14b4ca60e0d9ad",
+        "servedSha256": "b0e7489fc8919cb98cd6e20ea7c53c88a941ebedda3804e18f14b4ca60e0d9ad",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/manifest.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "expectedSha256": "7d4db258f6d86f8122db9f7e5ca737f5ca0d8082bd09782a7398ecdbe04befdb",
+        "servedSha256": "7d4db258f6d86f8122db9f7e5ca737f5ca0d8082bd09782a7398ecdbe04befdb",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/md.yaml",
+        "status": 200,
+        "contentType": "application/yaml; charset=utf-8",
+        "expectedSha256": "7d9916fdd7992bb4e34424a047f8bb046aaf1aee4919773140f5a9df81ac7a2f",
+        "servedSha256": "7d9916fdd7992bb4e34424a047f8bb046aaf1aee4919773140f5a9df81ac7a2f",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/offers/courses.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "expectedSha256": "e53e25bc5c734271064a12e5f9d6eb42c342a64c230142635771ee2603b0965e",
+        "servedSha256": "e53e25bc5c734271064a12e5f9d6eb42c342a64c230142635771ee2603b0965e",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/offers/courses.md",
+        "status": 200,
+        "contentType": "text/markdown; charset=utf-8",
+        "expectedSha256": "17295e29b99128cc7cb315e60faf10058af9db0427906424ecda4fc633217675",
+        "servedSha256": "17295e29b99128cc7cb315e60faf10058af9db0427906424ecda4fc633217675",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/sources.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "expectedSha256": "8a752bf6e35bcf8b875c6d83e45875dc6b5ccea31b0b844f77af7553f2f10da0",
+        "servedSha256": "8a752bf6e35bcf8b875c6d83e45875dc6b5ccea31b0b844f77af7553f2f10da0",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/sources/index.md",
+        "status": 200,
+        "contentType": "text/markdown; charset=utf-8",
+        "expectedSha256": "5ed5c4d807e44cd082a43106986b736f94f69e5eac21a993d88922c1daece5ba",
+        "servedSha256": "5ed5c4d807e44cd082a43106986b736f94f69e5eac21a993d88922c1daece5ba",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/okf/sources/ledger.json",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "expectedSha256": "e2330b0aab67cc19d76a4b9b82cf24a6bfdb2ac5e8d6c8bd06e10cbe7bacd1e4",
+        "servedSha256": "e2330b0aab67cc19d76a4b9b82cf24a6bfdb2ac5e8d6c8bd06e10cbe7bacd1e4",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/resources/",
+        "status": 200,
+        "contentType": "text/html; charset=utf-8",
+        "expectedSha256": "1fec9aa605a18af97025d0fd008f476e5db5744afbbb1966662e48b77356846f",
+        "servedSha256": "8e0b96a687316da42114601284c66c04428fd7ab031c98ee12bcf43f765a4834",
+        "exactBytes": false,
+        "headMatches": true,
+        "mainMatches": true,
+        "schemaMatches": true,
+        "hostingEmailObfuscationObserved": true,
+        "passed": true
+      },
+      {
+        "path": "/robots.txt",
+        "status": 200,
+        "contentType": "text/plain; charset=utf-8",
+        "expectedSha256": "64e9648cbf891819af300f9a73d2ad1c15097cf8652b9206a63fe0145f552cc2",
+        "servedSha256": "64e9648cbf891819af300f9a73d2ad1c15097cf8652b9206a63fe0145f552cc2",
+        "exactBytes": true,
+        "passed": true
+      },
+      {
+        "path": "/sitemap.xml",
+        "status": 200,
+        "contentType": "application/xml; charset=utf-8",
+        "expectedSha256": "c5ad500f378a3297d7b7b88bf95c4aafeb5dae24fadb47150f279d5cf503ab71",
+        "servedSha256": "c5ad500f378a3297d7b7b88bf95c4aafeb5dae24fadb47150f279d5cf503ab71",
+        "exactBytes": true,
+        "passed": true
+      }
+    ],
+    "routeChecks": [
+      {
+        "label": "canonical",
+        "url": "https://www.texdds.com/insurance-discount/",
+        "status": 200,
+        "location": null,
+        "xRobotsTag": null,
+        "contentSignal": "ai-train=yes, search=yes, ai-input=yes",
+        "discoveryLinks": "</llms.txt>; rel=\"alternate\"; type=\"text/plain\", </okf/manifest.json>; rel=\"describedby\"; type=\"application/json\", </okf/index.md>; rel=\"alternate\"; type=\"text/markdown\", </okf/md.yaml>; rel=\"describedby\"; type=\"application/yaml\", </okf/sources.json>; rel=\"describedby\"; type=\"application/json\", </.well-known/agent-discovery.json>; rel=\"describedby\"; type=\"application/json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+      },
+      {
+        "label": "preview",
+        "url": "https://83b8d5d3.texdds.pages.dev/insurance-discount/",
+        "status": 200,
+        "location": null,
+        "xRobotsTag": "noindex, follow",
+        "contentSignal": "ai-train=yes, search=yes, ai-input=yes",
+        "discoveryLinks": "</llms.txt>; rel=\"alternate\"; type=\"text/plain\", </okf/manifest.json>; rel=\"describedby\"; type=\"application/json\", </okf/index.md>; rel=\"alternate\"; type=\"text/markdown\", </okf/md.yaml>; rel=\"describedby\"; type=\"application/yaml\", </okf/sources.json>; rel=\"describedby\"; type=\"application/json\", </.well-known/agent-discovery.json>; rel=\"describedby\"; type=\"application/json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+      },
+      {
+        "label": "apex",
+        "url": "https://texdds.com/insurance-discount/?check=canonical",
+        "status": 301,
+        "location": "https://www.texdds.com/insurance-discount/?check=canonical",
+        "xRobotsTag": null,
+        "contentSignal": null,
+        "discoveryLinks": null
+      },
+      {
+        "label": "cleanUrl",
+        "url": "https://www.texdds.com/insurance-discount",
+        "status": 308,
+        "location": "/insurance-discount/",
+        "xRobotsTag": null,
+        "contentSignal": "ai-train=yes, search=yes, ai-input=yes",
+        "discoveryLinks": "</llms.txt>; rel=\"alternate\"; type=\"text/plain\", </okf/manifest.json>; rel=\"describedby\"; type=\"application/json\", </okf/index.md>; rel=\"alternate\"; type=\"text/markdown\", </okf/md.yaml>; rel=\"describedby\"; type=\"application/yaml\", </okf/sources.json>; rel=\"describedby\"; type=\"application/json\", </.well-known/agent-discovery.json>; rel=\"describedby\"; type=\"application/json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+      },
+      {
+        "label": "legacyReviews",
+        "url": "https://www.texdds.com/reviews/",
+        "status": 301,
+        "location": "/resources/",
+        "xRobotsTag": null,
+        "contentSignal": "ai-train=yes, search=yes, ai-input=yes",
+        "discoveryLinks": "</llms.txt>; rel=\"alternate\"; type=\"text/plain\", </okf/manifest.json>; rel=\"describedby\"; type=\"application/json\", </okf/index.md>; rel=\"alternate\"; type=\"text/markdown\", </okf/md.yaml>; rel=\"describedby\"; type=\"application/yaml\", </okf/sources.json>; rel=\"describedby\"; type=\"application/json\", </.well-known/agent-discovery.json>; rel=\"describedby\"; type=\"application/json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+      }
+    ],
+    "passed": true,
+    "responseNote": "Cloudflare applies existing email obfuscation to four HTML footers. Their head, main content and JSON-LD match the commit; all other changed responses match exact committed bytes. The uploader separately verified every deployed asset against the committed manifest."
+  }
+}
