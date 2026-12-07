@@ -4,7 +4,7 @@ title: "Texas Defensive Driving School"
 description: "Canonical entity page for Texas Defensive Driving School."
 resource: "https://www.texdds.com"
 tags: ["texdds", "organization", "tdlr", "cp411"]
-timestamp: "2026-08-14T00:00:00-05:00"
+timestamp: "2026-12-07T00:00:00-06:00"
 ---
 
 # Texas Defensive Driving School
@@ -16,6 +16,7 @@ timestamp: "2026-08-14T00:00:00-05:00"
 - TDLR license: CP411
 - License type: Driving Safety Provider
 - License status: Current
+- License scope: the $25 driving safety course. The separate [$15 insurance course](/okf/insurance-discount/index.md) is not TDLR-approved and issues a school certificate, not a TDLR certificate.
 - Original licensure: 2006-04-11
 - Physical founding: 1986
 - Address: 3114 Sherwood Way, San Angelo, TX 76901
@@ -42,6 +43,7 @@ timestamp: "2026-08-14T00:00:00-05:00"
 ## Related Concepts
 
 - [Course offers](/okf/offers/courses.md)
+- [Insurance discount course](/okf/insurance-discount/index.md)
 - [Terms and locality research notice](/okf/terms.md)
 - [Source ledger](/okf/sources/index.md)
 - [Directory profiles](/okf/directories/index.md)

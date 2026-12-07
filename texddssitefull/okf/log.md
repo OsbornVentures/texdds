@@ -4,10 +4,18 @@ title: "TexDDS OKF Change Log"
 description: "Chronological build and source-integration log."
 resource: "https://www.texdds.com/okf/log.md"
 tags: ["texdds", "log"]
-timestamp: "2026-08-14T00:00:00-05:00"
+timestamp: "2026-12-07T00:00:00-06:00"
 ---
 
 # TexDDS OKF Change Log
+
+## [2026-12-07] Insurance discount course
+
+- Added the separate $15 insurance course guide and ten matching FAQs with stable landing-page fragments and a dedicated JSON export.
+- Recorded school-confirmed November 19 course details as operator-attested: six hours online, phone access, chapter quizzes, no final exam and a downloadable school certificate. The course is not TDLR-approved and cannot dismiss a ticket.
+- Corrected the Resources insurance answer and synchronized the entity, offer and FAQ exports. Replaced the prior conditional ticket-dismissal wording with an absolute exclusion.
+- Preserved canonical course and Offer URLs on the Courses page while allowing enrollment links on the new customer Insurance Discount page.
+- Updated source-ledger aliases, knowledge catalogs, discovery mirrors and page revision dates. No insurer acceptance, discount amount or discount duration is promised.
 
 ## [2026-12-03] Fragment audit
 

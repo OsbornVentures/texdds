@@ -13,6 +13,14 @@ Redirects, known bots, failed responses and cart/shipping pages do not count.
 This retains the live daily-IP method; the unreleased 48-hour filter is not used.
 The report cannot establish paid orders, billable courses or ad-caused sales.
 
+The `/insurance-discount/` page inherits the main site's existing Google Tag
+Manager loader. When it is the first observed public-site page before a matching
+payment-page visit, the existing collector includes it under `other_main_site`
+("Other website pages" in the daily email), with the same daily-IP deduplication.
+The separate campaign enrollment-click counts cover `go.texdds.com` only. This
+does not add insurance-specific click counts, a product breakdown or verified
+paid sales to the report.
+
 Corrected completed-day snapshots have measurement version
 `dual-host-daily-ip-v2`. Older cached estimates are recalculated only if the
 traffic service can supply them. A successful correction retains the original

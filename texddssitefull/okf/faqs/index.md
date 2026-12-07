@@ -4,7 +4,7 @@ title: "TexDDS Defensive Driving FAQ"
 description: "Verified statewide defensive-driving answers with stable resource fragments."
 resource: "https://www.texdds.com/resources/#texdds-faq"
 tags: ["texdds", "faq", "defensive-driving", "ticket-dismissal"]
-timestamp: "2026-08-14T00:00:00-05:00"
+timestamp: "2026-12-07T00:00:00-06:00"
 ---
 
 # TexDDS Defensive Driving FAQ
@@ -71,9 +71,11 @@ Sources: [Texas Department of Public Safety](https://www.dps.texas.gov/section/d
 
 Fragment: [https://www.texdds.com/resources/#faq-insurance-discount](https://www.texdds.com/resources/#faq-insurance-discount)
 
-TexDDS offers a separate six-hour, $15 insurance-discount course. Ask your insurer whether it qualifies before enrolling. That option is not a ticket-dismissal course unless a court has separately approved your case and directed you to an eligible course.
+TexDDS offers a separate six-hour, $15 insurance-discount course. Ask your insurer whether it qualifies before enrolling. That option cannot be used to dismiss a ticket.
 
-Sources: [Texas Department of Licensing and Regulation](https://www.tdlr.texas.gov/driver/safety/students/taking-a-course.htm) / [Texas Defensive Driving School](https://www.texdds.com/courses/)
+Sources: [Texas Defensive Driving School](https://www.texdds.com/insurance-discount/#course-details)
+
+See also the [insurance course guide](/okf/insurance-discount/index.md) and [insurance FAQ export](/okf/insurance-discount/faqs.json).
 
 ## Is Texas Defensive Driving School licensed by Texas?
 

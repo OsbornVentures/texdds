@@ -2,33 +2,33 @@
   "schemaVersion": 1,
   "deployRoot": "texddssitefull",
   "canonicalOrigin": "https://www.texdds.com",
-  "fileCount": 113,
-  "byteCount": 7348689,
+  "fileCount": 116,
+  "byteCount": 7453621,
   "files": [
     {
       "path": ".well-known/agent-discovery.json",
-      "bytes": 3438,
-      "sha256": "faabb6d7ab7136640b2368ff920df26dcdf9ca3005034a9a7577ebe049fc1576"
+      "bytes": 3803,
+      "sha256": "a6a76c0a8f48e1207ed79a68a84c0ea97399b83df4aa4928aff54e5021682721"
     },
     {
       "path": ".well-known/agent-skills/index.json",
       "bytes": 540,
-      "sha256": "bd85fb97ab416a4b671065b9ae83eb4b082494ff0884b9eaad5625683901fb2a"
+      "sha256": "9fd75763c933fe2266911b9547733022a88ca4d00fe61bb6c1d6297697cdc493"
     },
     {
       "path": ".well-known/agent-skills/texdds-site-discovery/SKILL.md",
-      "bytes": 2554,
-      "sha256": "f486e845ff024e8b24cf40db8586896bb83e6f1bc43b4d6f52ebbc7a157a1c29"
+      "bytes": 2956,
+      "sha256": "2e70c73a754499c1c13f0a1063001104443566cd605bb400c1ae44fd9a3d122f"
     },
     {
       "path": ".well-known/ai-discovery.json",
-      "bytes": 3438,
-      "sha256": "faabb6d7ab7136640b2368ff920df26dcdf9ca3005034a9a7577ebe049fc1576"
+      "bytes": 3803,
+      "sha256": "a6a76c0a8f48e1207ed79a68a84c0ea97399b83df4aa4928aff54e5021682721"
     },
     {
       "path": ".well-known/api-catalog",
-      "bytes": 2549,
-      "sha256": "17aa1f2ebd251f62615e15adcc8c1ba684c81a6bd8ea3127f9733737c0d010a1"
+      "bytes": 2919,
+      "sha256": "588aa10ba77accf1e847d93b0bd33c2438b4d6838258b829b9652d1bb42c2305"
     },
     {
       "path": ".well-known/author.json",
@@ -37,33 +37,33 @@
     },
     {
       "path": ".well-known/llms.txt",
-      "bytes": 5018,
-      "sha256": "c03603b5bd26f83f79515c3d897994957083ffad5d1f8f54d25b849247c82993"
+      "bytes": 5583,
+      "sha256": "26c1b2a008a004746ee581952d368efdc2bcec338787f8be924aea45d0a51049"
     },
     {
       "path": ".well-known/okf-index.md",
-      "bytes": 1829,
-      "sha256": "a194cd0fdc019a788666fd253031dc8effac6dd2948878df9ac21500860aa78a"
+      "bytes": 2136,
+      "sha256": "c414d936c947cbd36e8ebf17d458cfcdbc1e0700d0446efe00239113bab3fbf3"
     },
     {
       "path": ".well-known/okf-manifest.json",
-      "bytes": 17495,
-      "sha256": "b09159e907ce07257311b6fa34ecf41031fe42f7e82c68af6d143d8adb87cee3"
+      "bytes": 18510,
+      "sha256": "7d4db258f6d86f8122db9f7e5ca737f5ca0d8082bd09782a7398ecdbe04befdb"
     },
     {
       "path": ".well-known/okf-md.yaml",
-      "bytes": 9090,
-      "sha256": "449a38a74255babc49c1dd6874aa79bda2fc846a64e62c9a2d09da38194bd6a2"
+      "bytes": 9482,
+      "sha256": "7d9916fdd7992bb4e34424a047f8bb046aaf1aee4919773140f5a9df81ac7a2f"
     },
     {
       "path": ".well-known/okf-sources.json",
-      "bytes": 471738,
-      "sha256": "49a4c1ad92f2ef709888c48039d8707437d71eb5194f14e291b6f6bc6285055c"
+      "bytes": 472678,
+      "sha256": "8a752bf6e35bcf8b875c6d83e45875dc6b5ccea31b0b844f77af7553f2f10da0"
     },
     {
       "path": ".well-known/site-status.json",
-      "bytes": 908,
-      "sha256": "394b9479073c14acea9b6ab2fa2e50c82a81ef3db13d7e08d5a1b2e835781fef"
+      "bytes": 1025,
+      "sha256": "3dd0d9e56d33d2bb60b0c264495c679a70856e920edd463480faf3bc8592737c"
     },
     {
       "path": "404.html",
@@ -157,8 +157,8 @@
     },
     {
       "path": "courses/index.html",
-      "bytes": 81713,
-      "sha256": "070b8686fba7667cedb72f2bd5590aabd9fd5c79744490b471cc61d9f13325ba"
+      "bytes": 82334,
+      "sha256": "bd9148ae2fb946bd57a4ec001cdbd1b159fd6e061ed5c41ea77e34e3b7499a89"
     },
     {
       "path": "favicon.ico",
@@ -167,18 +167,23 @@
     },
     {
       "path": "index.html",
-      "bytes": 93031,
-      "sha256": "21ca1c2b9c6b4e554525e95227cf62a3adb55f3b27dd48782991ab1e71691a9e"
+      "bytes": 93271,
+      "sha256": "13153f8bf6b6a95a8589e690fc7c1e02f0c55a95c2ed4d21cbc60af8db86285c"
+    },
+    {
+      "path": "insurance-discount/index.html",
+      "bytes": 80015,
+      "sha256": "2e69b159d9cb196065ac48a4519308539b6ee87c293b74b56e1193a88305b974"
     },
     {
       "path": "llms.txt",
-      "bytes": 5018,
-      "sha256": "c03603b5bd26f83f79515c3d897994957083ffad5d1f8f54d25b849247c82993"
+      "bytes": 5583,
+      "sha256": "26c1b2a008a004746ee581952d368efdc2bcec338787f8be924aea45d0a51049"
     },
     {
       "path": "okf/AGENTS.md",
-      "bytes": 2210,
-      "sha256": "010fcc6632a2b5d0a7460a49e18d234540ef9111f1eaca9e15b5c42aa3917063"
+      "bytes": 2518,
+      "sha256": "5f11e6ce77027dbdd1184b5c768b4702c0d5c6f7c37c42234256c1bee61fa97b"
     },
     {
       "path": "okf/directories/index.md",
@@ -187,33 +192,43 @@
     },
     {
       "path": "okf/entities/texdds.md",
-      "bytes": 3819,
-      "sha256": "b1b8bb49d6b976b40d1d38df19d8af4c7699c6578a907e830c636755aeae67f6"
+      "bytes": 4079,
+      "sha256": "7ba3b70ca256420d43d7c47b5483a76e2580a035942502acf548d268c98f4a12"
     },
     {
       "path": "okf/entity.json",
-      "bytes": 21546,
-      "sha256": "977ee75c305862b3388e0e49aef4cd94fa9088b69c8c11e146b92f1d216fe6e4"
+      "bytes": 22132,
+      "sha256": "5e36bd86cca7e728dc67802c4583ddf2cdf02248a65631f69c249c09876b18db"
     },
     {
       "path": "okf/faqs/faqs.json",
-      "bytes": 7114,
-      "sha256": "9851c8a797a08ab8862ec9e93e32c929b4acb6e469b12006771cd23284bf8d3c"
+      "bytes": 6973,
+      "sha256": "eb2a8d69e6cfc148c23781c737b07b42e94cc333976ed66c9cfb3731e35eccc5"
     },
     {
       "path": "okf/faqs/index.md",
-      "bytes": 6302,
-      "sha256": "38a9fcb5af6bd06b549702e8253f5ee321622bbeffd7e43ad123608fdf03c0f2"
+      "bytes": 6258,
+      "sha256": "87316f92982110ca4fe9be6965b38eb38e855a021815ef201f7437bd79172e1e"
     },
     {
       "path": "okf/index.html",
-      "bytes": 14606,
-      "sha256": "88b5cdac73a1176b9d0915d265f17cc1f6a3b30c6237982fc536c3ca41c8ede2"
+      "bytes": 15002,
+      "sha256": "1dbd172b3dfb0ea457fabcbdde1b1f5b47e401751739f0e651b6cf7fe43008b7"
     },
     {
       "path": "okf/index.md",
-      "bytes": 7427,
-      "sha256": "39185da239a127e53db8eba7d5e355921779c2a2238fd516649ed886b231f314"
+      "bytes": 7772,
+      "sha256": "ad341ff46e43da49a99034106b18847d9d82a45365b01e6fc1491ee1805f3608"
+    },
+    {
+      "path": "okf/insurance-discount/faqs.json",
+      "bytes": 5842,
+      "sha256": "e551383b5e50e597ae8b9efd8307bbd202af1567643a5f9fb3e6dd36374e0b64"
+    },
+    {
+      "path": "okf/insurance-discount/index.md",
+      "bytes": 5466,
+      "sha256": "bc44079ee23f1e9f6ff9dab6848c8c095c573637cb359833305a1bef1eff1019"
     },
     {
       "path": "okf/localities/abilene.md",
@@ -357,28 +372,28 @@
     },
     {
       "path": "okf/log.md",
-      "bytes": 5398,
-      "sha256": "48ed70f8b9246bdd31771c6b5045464a634ae42c9f4cdc1ac8efafd762106dfc"
+      "bytes": 6305,
+      "sha256": "b0e7489fc8919cb98cd6e20ea7c53c88a941ebedda3804e18f14b4ca60e0d9ad"
     },
     {
       "path": "okf/manifest.json",
-      "bytes": 17495,
-      "sha256": "b09159e907ce07257311b6fa34ecf41031fe42f7e82c68af6d143d8adb87cee3"
+      "bytes": 18510,
+      "sha256": "7d4db258f6d86f8122db9f7e5ca737f5ca0d8082bd09782a7398ecdbe04befdb"
     },
     {
       "path": "okf/md.yaml",
-      "bytes": 9090,
-      "sha256": "449a38a74255babc49c1dd6874aa79bda2fc846a64e62c9a2d09da38194bd6a2"
+      "bytes": 9482,
+      "sha256": "7d9916fdd7992bb4e34424a047f8bb046aaf1aee4919773140f5a9df81ac7a2f"
     },
     {
       "path": "okf/offers/courses.json",
-      "bytes": 2609,
-      "sha256": "3c0b8d6d4dafa1fa00e9b251e18001ffe72bc1fe2aaa491e207e827c259b2078"
+      "bytes": 2987,
+      "sha256": "e53e25bc5c734271064a12e5f9d6eb42c342a64c230142635771ee2603b0965e"
     },
     {
       "path": "okf/offers/courses.md",
-      "bytes": 1574,
-      "sha256": "eb6cfc56c435a2505f0298ae40eef1c3941b48d1465d6c21edfee51349374a04"
+      "bytes": 1859,
+      "sha256": "17295e29b99128cc7cb315e60faf10058af9db0427906424ecda4fc633217675"
     },
     {
       "path": "okf/reviews/index.md",
@@ -387,18 +402,18 @@
     },
     {
       "path": "okf/sources.json",
-      "bytes": 471738,
-      "sha256": "49a4c1ad92f2ef709888c48039d8707437d71eb5194f14e291b6f6bc6285055c"
+      "bytes": 472678,
+      "sha256": "8a752bf6e35bcf8b875c6d83e45875dc6b5ccea31b0b844f77af7553f2f10da0"
     },
     {
       "path": "okf/sources/index.md",
-      "bytes": 251201,
-      "sha256": "d4c483987f2115a6625548687b44e8ef8b4532157242628908450bd434043d58"
+      "bytes": 251994,
+      "sha256": "5ed5c4d807e44cd082a43106986b736f94f69e5eac21a993d88922c1daece5ba"
     },
     {
       "path": "okf/sources/ledger.json",
-      "bytes": 455403,
-      "sha256": "036cf6ea8d6e2fb3ec804da614a7a0e83c0d5a951553f2ffc67133ff242d381c"
+      "bytes": 456321,
+      "sha256": "e2330b0aab67cc19d76a4b9b82cf24a6bfdb2ac5e8d6c8bd06e10cbe7bacd1e4"
     },
     {
       "path": "okf/terms.md",
@@ -407,8 +422,8 @@
     },
     {
       "path": "resources/index.html",
-      "bytes": 104504,
-      "sha256": "275c65e5f94e50eca099c93dab05df469eee3e0ccccd92450570307d40c6d2af"
+      "bytes": 104334,
+      "sha256": "1fec9aa605a18af97025d0fd008f476e5db5744afbbb1966662e48b77356846f"
     },
     {
       "path": "reviews/index.html",
@@ -417,13 +432,13 @@
     },
     {
       "path": "robots.txt",
-      "bytes": 2135,
-      "sha256": "3b51d20409e3d7c938bec00c70465763d86b66fdead861a2395b464bfde92d2d"
+      "bytes": 2216,
+      "sha256": "64e9648cbf891819af300f9a73d2ad1c15097cf8652b9206a63fe0145f552cc2"
     },
     {
       "path": "sitemap.xml",
-      "bytes": 3134,
-      "sha256": "0ef74669cd4105a0dbaefea68831535b379c1f53b520a36177b9ef842b7b7d76"
+      "bytes": 3230,
+      "sha256": "c5ad500f378a3297d7b7b88bf95c4aafeb5dae24fadb47150f279d5cf503ab71"
     },
     {
       "path": "terms/index.html",

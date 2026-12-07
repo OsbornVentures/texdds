@@ -4,13 +4,18 @@ title: "TexDDS Source Ledger"
 description: "Verified public claims and citations used by the site."
 resource: "https://www.texdds.com/sources/"
 tags: ["texdds", "sources", "claims"]
-timestamp: "2026-08-14T00:00:00-05:00"
+timestamp: "2026-12-07T00:00:00-06:00"
 ---
 
 # TexDDS Source Ledger
 
+<a id="texdds-insurance-course-2026"></a>
+
+The separate insurance-course facts below were confirmed by the school on November 19, 2026 and integrated on December 7, 2026. This operator attestation does not establish insurer acceptance or guarantee a discount.
+
 | ID | Publisher | Claim | URL | Retrieved | Verification | Status |
 |---|---|---|---|---|---|---|
+| `texdds-insurance-course-2026` | Texas Defensive Driving School | TexDDS offers a separate $15, six-hour online insurance-discount course with phone access, chapter-end quizzes and no final exam. It provides a downloadable school certificate, not a TDLR certificate, is not TDLR-approved and cannot be used to dismiss a ticket. The insurer decides acceptance and any discount; customers must ask before enrolling. | [Source](https://www.texdds.com/insurance-discount/#course-details) | 2026-12-07 | operator-attested | verified |
 | `gary-presentations-school-biography-2026` | Texas Defensive Driving School | The school’s August 2026 instructor biography reports more than 2,000 course presentations by Gary Hensley. | [Source](https://www.texdds.com/about/#gary-hensley) | 2026-10-22 | operator-attested | verified |
 | `texdds-lifetime-students-2026` | Texas Defensive Driving School / Gary Hensley | Gary Hensley reports more than 100,000 lifetime students since the school began in 1986. | [Source](https://www.texdds.com/about/#student-count) | 2026-10-22 | operator-attested | verified |
 | `san-angelo-google-hours-geo-2026` | Google Business Profile | The San Angelo Google Business Profile displays open 24 hours daily and coordinates 31.4463849, -100.4782619. | [Source](https://www.google.com/maps/place/?q=place_id:ChIJgXTlZLblV4YRJJJo4kV2By4) | 2026-10-22 | primary-source | verified |

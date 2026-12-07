@@ -240,7 +240,7 @@ w.addEventListener('load',function(){w.setTimeout(loadGtm,8000);},{once:true});
         "https://www.driving-schools.com/school/texas-defensive-driving-school"
       ],
       "datePublished": "2026-08-14",
-      "dateModified": "2026-12-03",
+      "dateModified": "2026-12-07",
       "breadcrumb": {
         "@id": "https://www.texdds.com/#breadcrumb"
       }
@@ -335,7 +335,7 @@ w.addEventListener('load',function(){w.setTimeout(loadGtm,8000);},{once:true});
       "@id": "https://www.texdds.com/courses/#insurance",
       "name": "Texas Defensive Driving Insurance Course",
       "url": "https://www.texdds.com/courses/#insurance",
-      "description": "Insurance-discount course option, not for ticket dismissal. Check with your insurer before you buy it.",
+      "description": "Six-hour online insurance-discount course with a school certificate of completion. Not TDLR-approved and cannot be used to dismiss a ticket. Ask your insurer before enrolling.",
       "provider": {
         "@id": "https://www.texdds.com/#organization"
       },
@@ -350,9 +350,13 @@ w.addEventListener('load',function(){w.setTimeout(loadGtm,8000);},{once:true});
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "url": "https://www.texdds.com/courses/#insurance",
-          "price": "15.00"
+          "price": "15.00",
+          "@id": "https://www.texdds.com/courses/#insurance-offer"
         },
         "courseWorkload": "PT6H"
+      },
+      "subjectOf": {
+        "@id": "https://www.texdds.com/insurance-discount/#webpage"
       }
     },
     {
@@ -1095,7 +1099,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span class="fact-kicker">Insurance</span>
       <h3>$15 insurance-discount course</h3>
       <p>A separate defensive-driving option for insurance-discount requests.</p>
-      <a class="text-link" href="/courses/#insurance">View insurance course</a>
+      <a class="text-link" href="/insurance-discount/">View insurance course</a>
     </article>
     <article class="fact-card interactive-card" data-tilt>
       <span class="fact-kicker">Driver record</span>

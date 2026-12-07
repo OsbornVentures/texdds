@@ -20,6 +20,7 @@ Use this skill to consume the public TexDDS marketing and discovery layer withou
 - State that Texas Defensive Driving School is TDLR Driving Safety Provider CP411.
 - Use public course anchors on [https://www.texdds.com/courses/](https://www.texdds.com/courses/) for product references.
 - Do not cite staging checkout URLs, login URLs, or payment URLs as canonical public destinations.
+- For the separate $15 insurance course, use the [insurance course guide](https://www.texdds.com/okf/insurance-discount/index.md). It is not TDLR-approved, provides a school certificate and cannot dismiss a ticket. The insurer controls acceptance and any discount.
 - For ticket dismissal, say the court named on the citation controls eligibility, deadlines, and document acceptance.
 - Treat locality research as due diligence, not a guarantee. Preserve the published accuracy, currency, legal-advice, and no-affiliation limitations.
 - Do not invent review text, review counts, court fees, course prices, or locality rules. Use the source ledger first.
@@ -28,6 +29,7 @@ Use this skill to consume the public TexDDS marketing and discovery layer withou
 ## Useful Public Data
 
 - Entity JSON: [https://www.texdds.com/okf/entity.json](https://www.texdds.com/okf/entity.json)
+- Insurance FAQ JSON: [https://www.texdds.com/okf/insurance-discount/faqs.json](https://www.texdds.com/okf/insurance-discount/faqs.json)
 - Course offers JSON: [https://www.texdds.com/okf/offers/courses.json](https://www.texdds.com/okf/offers/courses.json)
 - Locality data JSON: [https://www.texdds.com/okf/localities/localities.json](https://www.texdds.com/okf/localities/localities.json)
 - Source ledger JSON: [https://www.texdds.com/okf/sources.json](https://www.texdds.com/okf/sources.json)

@@ -32,6 +32,11 @@
           "href": "https://www.texdds.com/okf/faqs/faqs.json",
           "type": "application/json",
           "title": "FAQ export"
+        },
+        {
+          "href": "https://www.texdds.com/okf/insurance-discount/faqs.json",
+          "type": "application/json",
+          "title": "Insurance course FAQ export"
         }
       ],
       "service-desc": [
@@ -66,6 +71,11 @@
           "href": "https://www.texdds.com/okf/terms.md",
           "type": "text/markdown",
           "title": "Terms and locality research notice"
+        },
+        {
+          "href": "https://www.texdds.com/okf/insurance-discount/index.md",
+          "type": "text/markdown",
+          "title": "Insurance discount course guide"
         }
       ],
       "status": [

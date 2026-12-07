@@ -61,19 +61,27 @@
     "slug": "texas-defensive-driving-insurance-course",
     "price": "15.00",
     "mode": "online",
-    "description": "Insurance-discount course option, not for ticket dismissal. Check with your insurer before you buy it.",
+    "description": "Six-hour online insurance-discount course with a school certificate of completion. Not TDLR-approved and cannot be used to dismiss a ticket. Ask your insurer before enrolling.",
     "cta": "Start insurance course",
     "status": "portal-price",
     "kind": "course",
     "duration": "6 hours",
     "workload": "PT6H",
     "facts": [
-      "Six-hour course",
-      "Insurance-discount use",
+      "Six-hour online course",
+      "Insurance-discount requests only",
+      "School certificate, not a TDLR certificate",
+      "Not TDLR-approved",
+      "Cannot be used to dismiss a ticket",
       "Confirm with your insurer first",
-      "Not for ticket dismissal"
+      "Phone access",
+      "Chapter-end quizzes; no final exam"
     ],
     "public_url": "https://www.texdds.com/courses/#insurance",
-    "customer_url": "https://www.texdds.com/courses/#insurance"
+    "customer_url": "https://www.texdds.com/courses/#insurance",
+    "information_url": "https://www.texdds.com/insurance-discount/",
+    "source_ids": [
+      "texdds-insurance-course-2026"
+    ]
   }
 ]

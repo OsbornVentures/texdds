@@ -1,11 +1,22 @@
 {
   "name": "TexDDS Source Ledger",
-  "generated": "2026-08-14T00:00:00-05:00",
+  "generated": "2026-12-07T00:00:00-06:00",
   "canonical": "https://www.texdds.com/okf/sources/ledger.json",
   "markdown": "https://www.texdds.com/okf/sources/index.md",
   "alias": "https://www.texdds.com/okf/sources.json",
-  "sourceCount": 629,
+  "sourceCount": 630,
   "sources": [
+    {
+      "id": "texdds-insurance-course-2026",
+      "claim": "TexDDS offers a separate $15, six-hour online insurance-discount course with phone access, chapter-end quizzes and no final exam. It provides a downloadable school certificate, not a TDLR certificate, is not TDLR-approved and cannot be used to dismiss a ticket. The insurer decides acceptance and any discount; customers must ask before enrolling.",
+      "publisher": "Texas Defensive Driving School",
+      "url": "https://www.texdds.com/insurance-discount/#course-details",
+      "support": "Course details confirmed by the school on November 19, 2026 and integrated into the public course guide on December 7, 2026. This operator attestation does not establish insurer acceptance, a discount amount or a discount duration.",
+      "confirmed": "2026-11-19",
+      "retrieved": "2026-12-07",
+      "verified": true,
+      "verificationMethod": "operator-attested"
+    },
     {
       "id": "gary-presentations-school-biography-2026",
       "claim": "The school’s August 2026 instructor biography reports more than 2,000 course presentations by Gary Hensley.",

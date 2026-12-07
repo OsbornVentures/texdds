@@ -3,7 +3,7 @@
   "bundle": "texdds-knowledge",
   "title": "Texas Defensive Driving School Knowledge Bundle",
   "description": "Portable markdown and JSON knowledge bundle for Texas Defensive Driving School, TDLR license CP411, course offers, public profiles, citations, and Texas locality pages.",
-  "generated": "2026-08-14T00:00:00-05:00",
+  "generated": "2026-12-07T00:00:00-06:00",
   "baseUrl": "https://www.texdds.com/okf/",
   "entrypoints": {
     "index": "https://www.texdds.com/okf/index.md",
@@ -20,7 +20,9 @@
     "wellKnown": "https://www.texdds.com/.well-known/agent-discovery.json",
     "author": "https://www.texdds.com/.well-known/author.json",
     "apiCatalog": "https://www.texdds.com/.well-known/api-catalog",
-    "agentSkills": "https://www.texdds.com/.well-known/agent-skills/index.json"
+    "agentSkills": "https://www.texdds.com/.well-known/agent-skills/index.json",
+    "insuranceDiscount": "https://www.texdds.com/okf/insurance-discount/index.md",
+    "insuranceFaqs": "https://www.texdds.com/okf/insurance-discount/faqs.json"
   },
   "conventions": {
     "frontmatter": [
@@ -38,7 +40,7 @@
     ],
     "identity": "The file path is the concept identity; normal markdown links define cross-document relationships.",
     "markdownNegotiation": "Static Pages uses explicit alternate and describedby links instead of Accept-header routing. Read okf/md.yaml to choose the best markdown, JSON, or HTML representation.",
-    "offerRouting": "Public offer references must point to https://www.texdds.com/courses/#course-anchor. Checkout URLs are implementation endpoints gated behind the customer courses page and must not be treated as canonical URLs."
+    "offerRouting": "Canonical product references use https://www.texdds.com/courses/#course-anchor. Checkout links are implementation endpoints available only on the customer Courses and Insurance Discount pages; they are not canonical product URLs or public APIs."
   },
   "publicOfferTargets": {
     "texas-defensive-driving-course": "https://www.texdds.com/courses/#defensive-driving",
@@ -48,13 +50,18 @@
   },
   "checkoutPolicy": {
     "indexed": false,
-    "scope": "The staging checkout module is intentionally excluded from discovery. Public schema, OKF, llms.txt, and non-course pages link to /courses/ anchors first.",
-    "gatedPage": "https://www.texdds.com/courses/"
+    "scope": "Checkout endpoints are excluded from machine discovery. Public schema, OKF and llms.txt retain canonical product URLs on /courses/ anchors. Customer enrollment links may appear on /courses/ and /insurance-discount/ only.",
+    "gatedPage": "https://www.texdds.com/courses/",
+    "gatedPages": [
+      "https://www.texdds.com/courses/",
+      "https://www.texdds.com/insurance-discount/"
+    ]
   },
   "producer": {
-    "name": "TexDDS static site generator",
-    "sourceFile": "site-tools/build_site.py",
-    "generatedOutput": "texddssitefull"
+    "name": "TexDDS maintained static handoff",
+    "sourceRepository": "https://github.com/OsbornVentures/texdds",
+    "sourceDirectory": "texddssitefull",
+    "maintenance": "Tracked static files are edited directly; no site generator is required."
   },
   "documents": [
     {
@@ -125,6 +132,19 @@
         "texdds",
         "offers",
         "pricing"
+      ]
+    },
+    {
+      "path": "okf/insurance-discount/index.md",
+      "type": "CourseGuide",
+      "title": "TexDDS Insurance Discount Course",
+      "description": "The separate $15 insurance course, insurer confirmation, school certificate and insurance FAQs.",
+      "resource": "https://www.texdds.com/insurance-discount/",
+      "tags": [
+        "texdds",
+        "insurance-discount",
+        "course",
+        "faq"
       ]
     },
     {
@@ -532,7 +552,8 @@
     "profileDirectory": "https://www.texdds.com/okf/directories/index.md",
     "localities": "https://www.texdds.com/okf/localities/localities.json",
     "offers": "https://www.texdds.com/okf/offers/courses.json",
-    "faqs": "https://www.texdds.com/okf/faqs/faqs.json"
+    "faqs": "https://www.texdds.com/okf/faqs/faqs.json",
+    "insuranceFaqs": "https://www.texdds.com/okf/insurance-discount/faqs.json"
   },
   "discovery": {
     "robots": "https://www.texdds.com/robots.txt",

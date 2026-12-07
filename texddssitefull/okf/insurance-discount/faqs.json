@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.texdds.com/insurance-discount/#faq",
+  "name": "TexDDS Insurance Discount Course FAQ",
+  "url": "https://www.texdds.com/insurance-discount/#faq",
+  "isPartOf": {
+    "@id": "https://www.texdds.com/insurance-discount/#webpage"
+  },
+  "generated": "2026-12-07T00:00:00-06:00",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "@id": "https://www.texdds.com/insurance-discount/#faq-insurance-discount",
+      "url": "https://www.texdds.com/insurance-discount/#faq-insurance-discount",
+      "name": "Can taking a course lower my car insurance in Texas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It may. Insurers set their own rules: some give a discount for completing a course, some don't, and some only accept a TDLR-approved driving safety course. Ask yours before you enroll."
+      },
+      "citation": [
+        "https://www.texdds.com/insurance-discount/#course-details"
+      ]
+    },
+    {
+      "@type": "Question",
+      "@id": "https://www.texdds.com/insurance-discount/#faq-discount-amount",
+      "url": "https://www.texdds.com/insurance-discount/#faq-discount-amount",
+      "name": "How much is the insurance discount?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your insurer sets it. The amount depends on the company and your policy, so we don't quote one."
+      },
+      "citation": [
+        "https://www.texdds.com/insurance-discount/#course-details"
+      ]
+    },
+    {
+      "@type": "Question",
+      "@id": "https://www.texdds.com/insurance-discount/#faq-discount-duration",
+      "url": "https://www.texdds.com/insurance-discount/#faq-discount-duration",
+      "name": "How long does the discount last?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your insurer decides that too. Ask how long it lasts and when you can take a course again to renew it."
+      },
+      "citation": [
+        "https://www.texdds.com/insurance-discount/#course-details"
+      ]
+    },
+    {
+      "@type": "Question",
+      "@id": "https://www.texdds.com/insurance-discount/#faq-ticket-dismissal",
+      "url": "https://www.texdds.com/insurance-discount/#faq-ticket-dismissal",
+      "name": "Can the $15 insurance course dismiss a ticket?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is an insurance-discount course only, and it does not come with a TDLR certificate. For a ticket, ask your court for permission first, then take the $25 driving safety course."
+      },
+      "citation": [
+        "https://www.texdds.com/insurance-discount/#course-details"
+      ]
+    },
+    {
+      "@type": "Question",
+      "@id": "https://www.texdds.com/insurance-discount/#faq-course-duration",
+      "url": "https://www.texdds.com/insurance-discount/#faq-course-duration",
+      "name": "How long does the insurance course take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Six hours."
+      },
+      "citation": [
+        "https://www.texdds.com/insurance-discount/#course-details"
+      ]
+    },
+    {
+      "@type": "Question",
+      "@id": "https://www.texdds.com/insurance-discount/#faq-course-device",
+      "url": "https://www.texdds.com/insurance-discount/#faq-course-device",
+      "name": "Can I take the insurance course on my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can take the course on a phone."
+      },
+      "citation": [
+        "https://www.texdds.com/insurance-discount/#course-details"
+      ]
+    },
+    {
+      "@type": "Question",
+      "@id": "https://www.texdds.com/insurance-discount/#faq-final-exam",
+      "url": "https://www.texdds.com/insurance-discount/#faq-final-exam",
+      "name": "Is there a final exam?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. There are quizzes at the end of each chapter, but no final exam."
+      },
+      "citation": [
+        "https://www.texdds.com/insurance-discount/#course-details"
+      ]
+    },
+    {
+      "@type": "Question",
+      "@id": "https://www.texdds.com/insurance-discount/#faq-certificate-submission",
+      "url": "https://www.texdds.com/insurance-discount/#faq-certificate-submission",
+      "name": "How do I get my certificate to my insurance company?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Download your certificate when you finish, then send it to your insurer the way they asked for it."
+      },
+      "citation": [
+        "https://www.texdds.com/insurance-discount/#course-details"
+      ]
+    },
+    {
+      "@type": "Question",
+      "@id": "https://www.texdds.com/insurance-discount/#faq-provider-license",
+      "url": "https://www.texdds.com/insurance-discount/#faq-provider-license",
+      "name": "Is Texas Defensive Driving School licensed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Texas Defensive Driving School holds TDLR Driving Safety Provider license CP411 for its $25 driving safety course. You can look it up on TDLR's provider search. The $15 insurance course is a separate course and is not TDLR-approved."
+      },
+      "citation": [
+        "https://www.texdds.com/insurance-discount/#course-details"
+      ]
+    },
+    {
+      "@type": "Question",
+      "@id": "https://www.texdds.com/insurance-discount/#faq-statewide",
+      "url": "https://www.texdds.com/insurance-discount/#faq-statewide",
+      "name": "Can I take the course from anywhere in Texas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The course is online, and Texas Defensive Driving School serves drivers in all 254 Texas counties."
+      },
+      "citation": [
+        "https://www.texdds.com/insurance-discount/#course-details"
+      ]
+    }
+  ]
+}

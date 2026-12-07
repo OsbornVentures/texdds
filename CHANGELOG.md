@@ -4,6 +4,27 @@ Dates use America/Chicago. Entries before November 23, 2026 are imported from
 local release records and the site's existing public OKF log. They are not
 historical Git commits or retroactive build attestations.
 
+## 2026-12-07 — Insurance discount course page
+
+- Added the $15 insurance discount landing page with insurer-first guidance,
+  the school-certificate distinction, a responsive course comparison and ten
+  matching visible/structured FAQs. The course is not TDLR-approved and cannot
+  be used to dismiss a ticket.
+- Linked the homepage insurance card and Courses details to the new page;
+  retained the existing purchase button and used the current migrated checkout
+  destination for the new enrollment links.
+- Corrected the Resources insurance answer and synchronized its structured
+  data and FAQ exports. Updated insurance offer metadata, operator-attested
+  source records, OKF concept/FAQ exports and discovery mirrors.
+- Preserved public course entity IDs and offer URLs; limited the new checkout
+  exception to the insurance landing page's $15 enrollment links. Added release
+  checks for that boundary and for visible/schema/export consistency.
+- Verified compatibility with the current LMS checkout and existing tracking
+  pipeline, including an insurance landing-to-payment reporting regression.
+  The report retains its existing Other website pages category for this route.
+- Updated affected page dates, sitemap, public maintenance log and static-file
+  hashes. This entry records source changes; no production deployment is claimed.
+
 ## 2026-12-03 — Catalog and fragment audit
 
 - Verified 272 live catalog links across 35 pages, all four selected checkout

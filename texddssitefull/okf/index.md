@@ -4,7 +4,7 @@ title: "TexDDS Knowledge Bundle"
 description: "Entry point for the TexDDS OKF bundle."
 resource: "https://www.texdds.com/okf/"
 tags: ["texdds", "index", "okf"]
-timestamp: "2026-08-14T00:00:00-05:00"
+timestamp: "2026-12-07T00:00:00-06:00"
 ---
 
 # TexDDS Knowledge Bundle
@@ -18,6 +18,7 @@ This bundle packages the stable public knowledge for Texas Defensive Driving Sch
 - [Terms and locality research notice](/okf/terms.md)
 - [Canonical entity](/okf/entities/texdds.md)
 - [Course offers](/okf/offers/courses.md)
+- [Insurance discount course](/okf/insurance-discount/index.md)
 - [Defensive-driving FAQ](/okf/faqs/index.md)
 - [Source ledger](/okf/sources/index.md)
 - [Locality index](/okf/localities/index.md)
@@ -26,7 +27,7 @@ This bundle packages the stable public knowledge for Texas Defensive Driving Sch
 
 ## Offer Routing
 
-All product references use public customer URLs on the Courses page. Checkout endpoints are gated behind that page and are not canonical knowledge-graph targets.
+All product references use public customer URLs on the Courses page. Checkout endpoints appear only on the customer Courses and Insurance Discount pages and are not canonical knowledge-graph targets.
 
 | Product | Price | Public customer URL |
 |---|---:|---|
@@ -45,6 +46,7 @@ All product references use public customer URLs on the Courses page. Checkout en
 | [TexDDS Terms and Locality Research Notice](/okf/terms.md) | TermsAndConditions | Terms summary and required limitations for locality and court information. |
 | [Texas Defensive Driving School](/okf/entities/texdds.md) | Organization | Canonical entity page for Texas Defensive Driving School. |
 | [TexDDS Course Offers](/okf/offers/courses.md) | OfferCatalog | Current course and driver-record offer ladder. |
+| [TexDDS Insurance Discount Course](/okf/insurance-discount/index.md) | CourseGuide | The separate $15 insurance course, insurer confirmation, school certificate and insurance FAQs. |
 | [TexDDS Defensive Driving FAQ](/okf/faqs/index.md) | FAQPage | Verified statewide defensive-driving answers with stable resource fragments. |
 | [TexDDS Source Ledger](/okf/sources/index.md) | SourceLedger | Verified public claims and citations used by the site. |
 | [TexDDS Directory Profiles](/okf/directories/index.md) | DirectoryLedger | Public directory and social profiles for the same entity. |
@@ -87,3 +89,4 @@ All product references use public customer URLs on the Courses page. Checkout en
 - [Localities JSON](/okf/localities/localities.json)
 - [Offers JSON](/okf/offers/courses.json)
 - [FAQ JSON](/okf/faqs/faqs.json)
+- [Insurance FAQ JSON](/okf/insurance-discount/faqs.json)

@@ -3,12 +3,86 @@ from __future__ import annotations
 import json
 import re
 from html import unescape
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
+from xml.etree import ElementTree
 
 
 TOOL_PARENT = Path(__file__).resolve().parents[1]
 ROOT = TOOL_PARENT if TOOL_PARENT.name == "texddssitefull" else TOOL_PARENT / "texddssitefull"
+INSURANCE_PAGE = "insurance-discount/index.html"
+INSURANCE_URL = "https://www.texdds.com/insurance-discount/"
+INSURANCE_CHECKOUT = "https://school.texdds.com/addreset/3"
+
+
+def portal_link_allowed(relative_path: str, url: str) -> bool:
+    """Keep checkout links on customer purchase pages, never in public exports."""
+    return relative_path == "courses/index.html" or (
+        relative_path == INSURANCE_PAGE and url == INSURANCE_CHECKOUT
+    )
+
+
+def normalized_text(text: str) -> str:
+    return re.sub(r"\s+", " ", text).strip()
+
+
+class ContentElements(HTMLParser):
+    """Read visible text by fragment, keeping nested links and entities intact."""
+
+    VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input",
+                 "link", "meta", "param", "source", "track", "wbr"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.stack = []
+        self.by_id = {}
+        self.headings = []
+        self.anchors = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag not in self.VOID_TAGS:
+            self.stack.append((tag, dict(attrs), []))
+
+    def handle_data(self, data):
+        for _, _, chunks in self.stack:
+            chunks.append(data)
+
+    def handle_endtag(self, tag):
+        for index in range(len(self.stack) - 1, -1, -1):
+            if self.stack[index][0] == tag:
+                _, attrs, chunks = self.stack[index]
+                text = normalized_text("".join(chunks))
+                if attrs.get("id"):
+                    self.by_id[attrs["id"]] = (tag, text)
+                if re.fullmatch(r"h[1-6]", tag):
+                    self.headings.append((tag, text))
+                if tag == "a":
+                    self.anchors.append((attrs, text))
+                del self.stack[index:]
+                # Adjacent block elements represent separate words in visible text.
+                if tag in {"p", "h1", "h2", "h3", "h4", "h5", "h6", "li"}:
+                    self.handle_data(" ")
+                return
+
+
+def faq_parity_errors(html: str, questions: list[dict]) -> list[str]:
+    content = ContentElements()
+    content.feed(html)
+    errors = []
+    for question in questions:
+        fragment = str(question.get("@id", "")).split("#", 1)[-1]
+        visible = content.by_id.get(fragment)
+        expected = normalized_text(
+            question.get("name", "") + " " + question.get("acceptedAnswer", {}).get("text", "")
+        )
+        if not fragment or visible is None:
+            errors.append(f"FAQ fragment has no visible answer: {fragment}")
+        elif visible[1] != expected:
+            errors.append(f"FAQ text differs from visible answer: {fragment}")
+        if ("h3", normalized_text(question.get("name", ""))) not in content.headings:
+            errors.append(f"FAQ question is not a visible H3: {fragment}")
+    return errors
 
 
 def internal_target(href: str) -> Path:
@@ -38,6 +112,112 @@ def json_string_values(value) -> list[str]:
 def is_absolute_http(value: str) -> bool:
     parsed = urlparse(value)
     return parsed.scheme in {"http", "https"} and bool(parsed.netloc)
+
+
+def validate_insurance_contract(root: Path) -> list[str]:
+    errors = []
+    page = root / INSURANCE_PAGE
+    if not page.exists():
+        return [f"missing insurance course page: {INSURANCE_PAGE}"]
+    html = page.read_text(encoding="utf-8")
+    content = ContentElements()
+    content.feed(html)
+    expected_title = "$15 Insurance Discount Course | Texas Defensive Driving School"
+    expected_description = (
+        "Texas Defensive Driving School's $15 online insurance discount course. "
+        "Six hours, separate from the $25 driving safety course. Ask your insurer first."
+    )
+    if [heading for tag, heading in content.headings if tag == "h1"] != [
+        "Texas Defensive Driving School: $15 Insurance Discount Course"
+    ]:
+        errors.append("insurance page: expected exactly one approved H1")
+    if f"<title>{expected_title}</title>" not in html:
+        errors.append("insurance page: title does not match approved title")
+    meta = re.search(r'<meta name="description" content="([^"]*)"', html)
+    if not meta or unescape(meta.group(1)) != expected_description:
+        errors.append("insurance page: meta description does not match approved description")
+    if f'<link rel="canonical" href="{INSURANCE_URL}">' not in html:
+        errors.append("insurance page: missing trailing-slash self canonical")
+    enroll_links = [attrs for attrs, label in content.anchors
+                    if label.lower() == "enroll in the $15 insurance course"]
+    if len(enroll_links) != 3 or any(link.get("href") != INSURANCE_CHECKOUT for link in enroll_links):
+        errors.append("insurance page: both buttons and closing text must use the insurance checkout")
+    if len([link for link in enroll_links if "button" in link.get("class", "").split()]) != 2:
+        errors.append("insurance page: expected two enrollment buttons")
+    if "<table" not in html:
+        errors.append("insurance page: comparison must be an HTML table")
+    schemas = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+    try:
+        schema = json.loads(schemas[0]) if len(schemas) == 1 else {}
+    except json.JSONDecodeError:
+        schema = {}
+    nodes = graph_nodes(schema)
+
+    def typed(kind):
+        return [node for node in nodes if kind in (
+            [node.get("@type")] if isinstance(node.get("@type"), str) else node.get("@type", [])
+        )]
+
+    for kind in ("WebPage", "BreadcrumbList", "Course", "FAQPage", "LocalBusiness"):
+        if len(typed(kind)) != 1:
+            errors.append(f"insurance page: expected one {kind} node")
+    if re.search(r'"@type"\s*:\s*"(?:AggregateRating|Review)"', json.dumps(schema)):
+        errors.append("insurance page: reviews and aggregate ratings must not be published")
+    if typed("BreadcrumbList") and not typed("BreadcrumbList")[0].get("@id"):
+        errors.append("insurance page: breadcrumb is missing its @id")
+    if typed("Course"):
+        course = typed("Course")[0]
+        if course.get("@id") != "https://www.texdds.com/courses/#insurance":
+            errors.append("insurance page: insurance course must retain its separate public identity")
+        offer = course.get("offers") or course.get("hasCourseInstance", {}).get("offers", {})
+        if (str(offer.get("price")) not in {"15", "15.0", "15.00"}
+                or offer.get("priceCurrency") != "USD"
+                or offer.get("url") != "https://www.texdds.com/courses/#insurance"):
+            errors.append("insurance page: course must have its own $15 USD public offer")
+    if typed("FAQPage"):
+        questions = typed("FAQPage")[0].get("mainEntity", [])
+        if len(questions) != 10 or len({q.get("@id") for q in questions}) != 10:
+            errors.append("insurance page: expected ten uniquely identified FAQ questions")
+        errors.extend(f"insurance page: {error}" for error in faq_parity_errors(html, questions))
+        export_path = root / "okf/insurance-discount/faqs.json"
+        try:
+            exported = json.loads(export_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            errors.append("insurance page: missing or invalid insurance FAQ export")
+        else:
+            def faq_content(items):
+                return [(item.get("@id"), item.get("name"),
+                         item.get("acceptedAnswer", {}).get("text")) for item in items]
+            if exported.get("@type") != "FAQPage" or faq_content(exported.get("mainEntity", [])) != faq_content(questions):
+                errors.append("insurance page: FAQ export differs from page schema")
+    sitemap = ElementTree.parse(root / "sitemap.xml").getroot()
+    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    sitemap_dates = {url.findtext("s:loc", namespaces=ns): url.findtext("s:lastmod", namespaces=ns)
+                     for url in sitemap.findall("s:url", ns)}
+    if INSURANCE_URL not in sitemap_dates:
+        errors.append("insurance page: missing from sitemap")
+    if typed("WebPage"):
+        webpage = typed("WebPage")[0]
+        if not webpage.get("datePublished") or webpage.get("dateModified") != sitemap_dates.get(INSURANCE_URL):
+            errors.append("insurance page: publication date missing or modification date differs from sitemap")
+    for original, alias in (
+        ("llms.txt", ".well-known/llms.txt"),
+        ("okf/manifest.json", ".well-known/okf-manifest.json"),
+        ("okf/md.yaml", ".well-known/okf-md.yaml"),
+        ("okf/sources.json", ".well-known/okf-sources.json"),
+    ):
+        if (root / original).read_bytes() != (root / alias).read_bytes():
+            errors.append(f"discovery mirror differs: {original} -> {alias}")
+    ledger = json.loads((root / "okf/sources/ledger.json").read_text(encoding="utf-8"))
+    source_export = json.loads((root / "okf/sources.json").read_text(encoding="utf-8"))
+    if ledger != source_export.get("sources") or len(ledger) != source_export.get("sourceCount"):
+        errors.append("source ledger and exported sources differ")
+    retired = "That option is not a ticket-dismissal course unless"
+    for relative in ("resources/index.html", "okf/faqs/index.md", "okf/faqs/faqs.json"):
+        text = (root / relative).read_text(encoding="utf-8")
+        if retired in text or "That option cannot be used to dismiss a ticket." not in text:
+            errors.append(f"{relative}: insurance ticket-dismissal correction is missing")
+    return errors
 
 
 def main() -> int:
@@ -169,8 +349,10 @@ def main() -> int:
     for file in sorted(set(files_to_scan)):
         text = file.read_text(encoding="utf-8")
         rel = file.relative_to(ROOT).as_posix()
-        if any(host in text for host in ("stg.texdds.com", "school.texdds.com")) and rel != "courses/index.html":
-            errors.append(f"{rel}: portal URL must only appear in courses/index.html")
+        if any(host in text for host in ("stg.texdds.com", "school.texdds.com")):
+            portal_urls = re.findall(r'https?://(?:stg|school)\.texdds\.com[^\s\"<>\)\']*', text)
+            if not portal_urls or any(not portal_link_allowed(rel, url) for url in portal_urls):
+                errors.append(f"{rel}: portal URL is outside its permitted customer purchase page")
         if re.search(r"https://texdds\.com(?:/|\b)", text):
             errors.append(f"{rel}: apex TexDDS URL must use https://www.texdds.com/")
         if "woff2" in text or "/assets/fonts/" in text or "@font-face" in text:
@@ -740,8 +922,8 @@ def main() -> int:
                         errors.append(f"{rel}: broken internal {attr} {value}")
                 if any(host in value for host in ("stg.texdds.com", "school.texdds.com")):
                     stg_refs.append(f"{rel}: {value}")
-                    if rel != "courses/index.html":
-                        errors.append(f"{rel}: portal link must stay gated behind /courses/")
+                    if not portal_link_allowed(rel, value):
+                        errors.append(f"{rel}: portal link is outside its permitted customer purchase page")
                     if value in required_purchase_links:
                         found_purchase_links.add(value)
 
@@ -831,6 +1013,7 @@ def main() -> int:
                 if traffic_pdf not in text:
                     errors.append(f"texas/index.html: missing statewide city-table context {traffic_pdf}")
 
+    errors.extend(validate_insurance_contract(ROOT))
     missing_purchase_links = sorted(required_purchase_links - found_purchase_links)
     for link in missing_purchase_links:
         errors.append(f"missing required purchase link {link}")

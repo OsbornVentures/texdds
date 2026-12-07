@@ -1,6 +1,6 @@
 version: "0.2"
 name: "TexDDS Markdown Negotiation Map"
-generated: "2026-08-14T00:00:00-05:00"
+generated: "2026-12-07T00:00:00-06:00"
 canonical: "https://www.texdds.com/okf/"
 contentNegotiation: "explicit-links"
 note: "This static site advertises markdown and data variants with HTML link alternates, HTTP Link headers, robots.txt, llms.txt, and well-known discovery. It does not depend on Accept-header routing for /okf/."
@@ -10,6 +10,8 @@ representations:
   manifest: "https://www.texdds.com/okf/manifest.json"
   sourcesJson: "https://www.texdds.com/okf/sources.json"
   sourceLedgerJson: "https://www.texdds.com/okf/sources/ledger.json"
+  insuranceFaqJson: "https://www.texdds.com/okf/insurance-discount/faqs.json"
+  insuranceGuide: "https://www.texdds.com/okf/insurance-discount/index.md"
   faqJson: "https://www.texdds.com/okf/faqs/faqs.json"
   llms: "https://www.texdds.com/llms.txt"
 entrypoints:
@@ -19,6 +21,11 @@ entrypoints:
   wellKnownMarkdownNegotiation: "https://www.texdds.com/.well-known/okf-md.yaml"
   wellKnownSourcesJson: "https://www.texdds.com/.well-known/okf-sources.json"
 documents:
+  - path: "okf/insurance-discount/index.md"
+    url: "https://www.texdds.com/okf/insurance-discount/index.md"
+    type: "CourseGuide"
+    title: "TexDDS Insurance Discount Course"
+    resource: "https://www.texdds.com/insurance-discount/"
   - path: "okf/index.md"
     url: "https://www.texdds.com/okf/index.md"
     type: "BundleIndex"

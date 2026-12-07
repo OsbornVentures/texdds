@@ -41,6 +41,18 @@ test('counts both payment hosts once per address, excluding redirects, bots and 
   assert.doesNotMatch(JSON.stringify(result),/192\.0\.2/);
 });
 
+test('insurance landing visitors reach the existing main-site payment estimate once per day',()=>{
+  const result=summarizePaymentTraffic([
+    row('192.0.2.15','www.texdds.com','/insurance-discount/',{datetime:'2026-12-02T11:00:00Z'}),
+    row('192.0.2.15','school.texdds.com','/checkout/pay'),
+    row('192.0.2.15','school.texdds.com','/checkout/pay',{datetime:'2026-12-02T12:05:00Z'})
+  ],window);
+  assert.equal(result.uniquePaymentIPs,1);
+  assert.equal(result.paymentRequests,2);
+  assert.deepEqual(result.origins,{ppc_page:0,homepage:0,locality:0,other_main_site:1,ambiguous:0,unknown:0});
+  assert.doesNotMatch(JSON.stringify(result),/192\.0\.2\.15/);
+});
+
 test('collector requests both checkout hosts and only public hosts for earlier pages',async()=>{
   const requests=[];const original=globalThis.fetch;
   globalThis.fetch=async(_url,options)=>{

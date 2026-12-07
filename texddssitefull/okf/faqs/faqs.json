@@ -3,7 +3,7 @@
   "@type": "FAQPage",
   "@id": "https://www.texdds.com/resources/#texdds-faq",
   "name": "TexDDS Defensive Driving FAQ",
-  "generated": "2026-08-14T00:00:00-05:00",
+  "generated": "2026-12-07T00:00:00-06:00",
   "mainEntity": [
     {
       "@type": "Question",
@@ -109,11 +109,10 @@
       "name": "Can I take defensive driving for an insurance discount?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "TexDDS offers a separate six-hour, $15 insurance-discount course. Ask your insurer whether it qualifies before enrolling. That option is not a ticket-dismissal course unless a court has separately approved your case and directed you to an eligible course."
+        "text": "TexDDS offers a separate six-hour, $15 insurance-discount course. Ask your insurer whether it qualifies before enrolling. That option cannot be used to dismiss a ticket."
       },
       "citation": [
-        "https://www.tdlr.texas.gov/driver/safety/students/taking-a-course.htm",
-        "https://www.texdds.com/courses/"
+        "https://www.texdds.com/insurance-discount/#course-details"
       ]
     },
     {

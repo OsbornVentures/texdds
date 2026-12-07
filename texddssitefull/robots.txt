@@ -12,6 +12,8 @@ Allow: /okf/sources/ledger.json
 Allow: /okf/localities/localities.json
 Allow: /okf/offers/courses.json
 Allow: /okf/faqs/faqs.json
+Allow: /okf/insurance-discount/index.md
+Allow: /okf/insurance-discount/faqs.json
 Allow: /.well-known/agent-discovery.json
 Allow: /.well-known/ai-discovery.json
 Allow: /.well-known/api-catalog

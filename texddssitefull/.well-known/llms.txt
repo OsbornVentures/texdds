@@ -5,6 +5,7 @@ Texas Defensive Driving School is a Texas Department of Licensing and Regulation
 ## Canonical pages
 - [Home](https://www.texdds.com/)
 - [Courses](https://www.texdds.com/courses/)
+- [Insurance discount course](https://www.texdds.com/insurance-discount/)
 - [Texas ticket-dismissal guide](https://www.texdds.com/texas-defensive-driving/)
 - [Texas locality hub](https://www.texdds.com/texas/)
 - [Resources, review sources, and public profiles](https://www.texdds.com/resources/)
@@ -17,6 +18,8 @@ Texas Defensive Driving School is a Texas Department of Licensing and Regulation
 - [OKF source ledger JSON](https://www.texdds.com/okf/sources.json)
 - [Verified defensive-driving FAQ](https://www.texdds.com/okf/faqs/index.md)
 - [FAQ JSON export](https://www.texdds.com/okf/faqs/faqs.json)
+- [Insurance course guide](https://www.texdds.com/okf/insurance-discount/index.md)
+- [Insurance FAQ JSON](https://www.texdds.com/okf/insurance-discount/faqs.json)
 - [OKF locality index](https://www.texdds.com/okf/localities/index.md)
 - [Agent discovery](https://www.texdds.com/.well-known/agent-discovery.json)
 - [Author](https://www.texdds.com/.well-known/author.json)
@@ -28,7 +31,7 @@ Texas Defensive Driving School is a Texas Department of Licensing and Regulation
 - [Texas Defensive Driving Insurance Course](https://www.texdds.com/courses/#insurance) - $15.00
 
 ## Checkout indexing policy
-Use the public offer targets above for product references. Checkout endpoints are gated behind the customer-facing Courses page and are intentionally omitted from llms.txt, OKF, sitemap, and schema as canonical URLs.
+Use the public offer targets above for product references. Checkout implementation links appear only on the customer-facing Courses and Insurance Discount pages and are intentionally omitted from llms.txt, OKF, sitemap, and schema as canonical URLs.
 
 ## Stable claims
 - Founded: 1986 in San Angelo by David L. Hensley, a retired Texas Department of Public Safety highway officer.
@@ -42,7 +45,7 @@ Use the public offer targets above for product references. Checkout endpoints ar
 - Ticket dismissal depends on the court named on the citation.
 - Driver record standalone price: $24.95.
 - Course plus driver record bundle: $44.95.
-- Insurance-discount course: $15.
+- Insurance-discount course: $15 for six hours online, with phone access, chapter-end quizzes and no final exam. The downloadable certificate comes from the school, not TDLR. This separate course is not TDLR-approved and cannot dismiss a ticket. Ask the insurer before enrolling; the insurer decides acceptance and any discount.
 - TexDDS is available statewide for eligible drivers in all 254 Texas counties, subject to court approval for ticket dismissal.
 
 ## Locality pages

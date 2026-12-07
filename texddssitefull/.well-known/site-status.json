@@ -1,7 +1,7 @@
 {
   "service": "Texas Defensive Driving School",
   "status": "available",
-  "generated": "2026-08-14T00:00:00-05:00",
+  "generated": "2026-12-07T00:00:00-06:00",
   "canonical": "https://www.texdds.com",
   "publicDiscovery": {
     "home": "https://www.texdds.com/",
@@ -11,11 +11,12 @@
     "okf": "https://www.texdds.com/okf/",
     "agentDiscovery": "https://www.texdds.com/.well-known/agent-discovery.json",
     "apiCatalog": "https://www.texdds.com/.well-known/api-catalog",
-    "agentSkills": "https://www.texdds.com/.well-known/agent-skills/index.json"
+    "agentSkills": "https://www.texdds.com/.well-known/agent-skills/index.json",
+    "insuranceDiscount": "https://www.texdds.com/insurance-discount/"
   },
   "notes": [
     "Static marketing and discovery site is available.",
     "Public course and locality data are read-only.",
-    "Checkout, login, and certificate workflows are gated behind the customer courses page and are not published as public APIs."
+    "Checkout implementation links appear on the customer Courses and Insurance Discount pages only. Login and certificate workflows remain outside the public discovery APIs."
   ]
 }

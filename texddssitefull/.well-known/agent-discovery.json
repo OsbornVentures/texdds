@@ -2,7 +2,7 @@
   "name": "Texas Defensive Driving School",
   "shortName": "TexDDS",
   "canonical": "https://www.texdds.com",
-  "generated": "2026-08-14T00:00:00-05:00",
+  "generated": "2026-12-07T00:00:00-06:00",
   "description": "Directed machine-readable discovery for Texas Defensive Driving School, TDLR Driving Safety Provider CP411.",
   "entrypoints": {
     "llms": "https://www.texdds.com/llms.txt",
@@ -32,7 +32,9 @@
     "robots": "https://www.texdds.com/robots.txt",
     "apiCatalog": "https://www.texdds.com/.well-known/api-catalog",
     "agentSkills": "https://www.texdds.com/.well-known/agent-skills/index.json",
-    "siteStatus": "https://www.texdds.com/.well-known/site-status.json"
+    "siteStatus": "https://www.texdds.com/.well-known/site-status.json",
+    "insuranceDiscount": "https://www.texdds.com/okf/insurance-discount/index.md",
+    "insuranceFaqs": "https://www.texdds.com/okf/insurance-discount/faqs.json"
   },
   "publicOfferTargets": {
     "texas-defensive-driving-course": "https://www.texdds.com/courses/#defensive-driving",
@@ -43,7 +45,11 @@
   "checkoutPolicy": {
     "indexed": false,
     "gatedPage": "https://www.texdds.com/courses/",
-    "note": "Checkout endpoints are gated behind the Courses page. Use public course anchors as canonical product URLs."
+    "note": "Checkout endpoints are implementation links on the customer Courses and Insurance Discount pages only. Use public course anchors as canonical product URLs; do not export checkout endpoints.",
+    "gatedPages": [
+      "https://www.texdds.com/courses/",
+      "https://www.texdds.com/insurance-discount/"
+    ]
   },
   "sameAs": [
     "https://www.google.com/search?kgmid=/g/1tm0tkyf",
